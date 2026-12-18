@@ -1,0 +1,1 @@
+window.cardConfig = {url:"",key:""};
