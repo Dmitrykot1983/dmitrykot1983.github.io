@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yLmYKfRt4pJckOTw8rnvCfNjFLZnYZn/1tXibMpH5LY=' 'sha256-Ih7cWXaAvGbCS8iaqrdN8Y37gS2AzEPxm1VDI9uSThs=' 'sha256-TskSu4iNJdoV/KvfEKTKcXGCFM6LJ/no1FooirVhuTE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src https://dmitrykot-api.franquicias-libertex.workers.dev; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width, initial-scale=1"><title>Дмитрий Кот</title><meta name="description" content="Dmitry Kot — traveller. Social profiles and contact."><link rel="preload" as="image" href="0.webp" fetchpriority="high"><meta name="theme-color" content="#12385e">
+<!doctype html><html lang="ru"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yLmYKfRt4pJckOTw8rnvCfNjFLZnYZn/1tXibMpH5LY=' 'sha256-Ih7cWXaAvGbCS8iaqrdN8Y37gS2AzEPxm1VDI9uSThs=' 'sha256-dCj0D1E556vtFhUJqO4uD2tKNk+NiHRA6roieVL70xM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src https://dmitrykot-api.franquicias-libertex.workers.dev; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width, initial-scale=1"><title>Дмитрий Кот</title><meta name="description" content="Dmitry Kot — traveller. Social profiles and contact."><link rel="preload" as="image" href="0.webp" fetchpriority="high"><meta name="theme-color" content="#12385e">
 <meta property="og:type" content="website"><meta property="og:title" content="Dmitry Kot"><meta property="og:url" content="https://dmitrykot.ru/"><meta property="og:description" content="Personal website">
 <meta property="og:image" content="https://dmitrykot.ru/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Portrait of Dmitry Kot">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Dmitry Kot"><meta name="twitter:description" content="Personal website"><meta name="twitter:image" content="https://dmitrykot.ru/share.jpg">
@@ -2895,40 +2895,12 @@ function resetHold(){cancelHold();if(!owner)document.querySelector('#viewMode')?
 window.addEventListener('blur',resetHold);document.addEventListener('visibilitychange',resetHold)
 lang.onclick=e=>{if(swallowTap&&e.detail!==0){swallowTap=false;e.preventDefault();return}show('<h2>'+langNames[L]+'</h2><div id=choices></div>');for(let k of menuOrder){let d=db[k],el=document.createElement('button');el.lang=k;el.dir='auto';el.setAttribute('aria-pressed',String(k===L));el.textContent=d[0];if(k==L)el.className='active';el.onclick=()=>{D.close();L=k;put('language',L);render();paint();fit()};choices.append(el)}choices.querySelector(".active").scrollIntoView({block:"nearest"})};render()
 function show(s){box.innerHTML=s;D.showModal();const title=box.querySelector("h2");if(title){title.tabIndex=-1;title.focus({preventScroll:true})}}
-$('#close').innerHTML=path('M5 5l14 14M19 5L5 19');$('#close').setAttribute('aria-label','Close');$('#close').onclick=()=>D.close();const payLabels={
-ru:"Карта РФ|Зарубежная карта|Скоро|Наведите камеру телефона на QR-код для перевода",
-en:"Russian card|International card|Soon|Scan the QR code with your phone to transfer",
-vi:"Thẻ Nga|Thẻ quốc tế|Sắp có|Quét mã QR bằng điện thoại để chuyển tiền",
-th:"บัตรรัสเซีย|บัตรต่างประเทศ|เร็ว ๆ นี้|สแกนโค้ด QR ด้วยโทรศัพท์เพื่อโอนเงิน",
-lo:"ບັດລັດເຊຍ|ບັດຕ່າງປະເທດ|ໄວໆນີ້|ສະແກນ QR ດ້ວຍໂທລະສັບເພື່ອໂອນເງິນ",
-km:"កាតរុស្ស៊ី|កាតបរទេស|ឆាប់ៗនេះ|ស្កេនកូដ QR តាមទូរសព្ទដើម្បីផ្ទេរប្រាក់",
-my:"ရုရှားကတ်|နိုင်ငံခြားကတ်|မကြာမီ|ငွေလွှဲရန် ဖုန်းဖြင့် QR ကုဒ်ကို စကင်ဖတ်ပါ",
-id:"Kartu Rusia|Kartu luar negeri|Segera|Pindai kode QR dengan ponsel untuk transfer",
-ms:"Kad Rusia|Kad luar negara|Akan datang|Imbas kod QR dengan telefon untuk pindahan",
-fil:"Kard ng Russia|Kard mula sa ibang bansa|Malapit na|I-scan ang QR code gamit ang telepono para magpadala",
-"zh-Hans":"俄罗斯银行卡|境外银行卡|即将开放|请用手机扫描二维码转账",
-"zh-Hant":"俄羅斯銀行卡|境外銀行卡|即將開放|請用手機掃描 QR 碼轉帳",
-ja:"ロシア発行カード|海外発行カード|近日対応|スマホでQRコードを読み取って送金",
-ko:"러시아 발급 카드|해외 발급 카드|준비 중|휴대폰으로 QR 코드를 스캔하여 송금하세요",
-es:"Tarjeta rusa|Tarjeta extranjera|Pronto|Escanea el código QR con el móvil para transferir",
-pt:"Cartão russo|Cartão estrangeiro|Em breve|Leia o código QR com o celular para transferir",
-de:"Russische Karte|Ausländische Karte|Bald|QR-Code mit dem Smartphone scannen und überweisen",
-fr:"Carte russe|Carte étrangère|Bientôt|Scannez le QR code avec votre téléphone pour effectuer le virement",
-it:"Carta russa|Carta estera|A breve|Scansiona il codice QR con il telefono per il bonifico",
-nl:"Russische kaart|Buitenlandse kaart|Binnenkort|Scan de QR-code met je telefoon om geld over te maken",
-hi:"रूसी कार्ड|विदेशी कार्ड|जल्द ही|पैसे भेजने के लिए फ़ोन से QR कोड स्कैन करें",
-bn:"রাশিয়ার কার্ড|বিদেশি কার্ড|শীঘ্রই|টাকা পাঠাতে ফোন দিয়ে QR কোড স্ক্যান করুন",
-ur:"روسی کارڈ|غیر ملکی کارڈ|جلد|رقم بھیجنے کے لیے فون سے QR کوڈ اسکین کریں",
-ar:"بطاقة روسية|بطاقة أجنبية|قريبًا|امسح رمز QR بهاتفك للتحويل",
-tr:"Rusya kartı|Yabancı kart|Yakında|Transfer için QR kodunu telefonunuzla tarayın",
-he:"כרטיס רוסי|כרטיס זר|בקרוב|סרקו את קוד ה-QR בטלפון כדי להעביר כסף",
-kk:"Ресей картасы|Шетел картасы|Жақында|Аудару үшін QR кодын телефонмен сканерлеңіз"
-}
+$('#close').innerHTML=path('M5 5l14 14M19 5L5 19');$('#close').setAttribute('aria-label','Close');$('#close').onclick=()=>D.close();const payLabels={"ru":"Карта РФ|Зарубежная карта|Скоро|Наведите камеру телефона на QR-код для перевода","en":"|Bank card|Soon","vi":"|Thẻ ngân hàng|Sắp có","th":"|บัตรธนาคาร|เร็ว ๆ นี้","lo":"|ບັດທະນາຄານ|ໄວໆນີ້","km":"|កាតធនាគារ|ឆាប់ៗនេះ","my":"|ဘဏ်ကတ်|မကြာမီ","id":"|Kartu bank|Segera","ms":"|Kad bank|Akan datang","fil":"|Bank card|Malapit na","zh-Hans":"|银行卡|即将开放","zh-Hant":"|銀行卡|即將開放","ja":"|銀行カード|近日対応","ko":"|은행 카드|준비 중","es":"|Tarjeta bancaria|Pronto","pt":"|Cartão bancário|Em breve","de":"|Bankkarte|Bald","fr":"|Carte bancaire|Bientôt","it":"|Carta bancaria|A breve","nl":"|Bankpas|Binnenkort","hi":"|बैंक कार्ड|जल्द ही","bn":"|ব্যাংক কার্ড|শীঘ্রই","ur":"|بینک کارڈ|جلد","ar":"|بطاقة بنكية|قريبًا","tr":"|Banka kartı|Yakında","he":"|כרטיס בנקאי|בקרוב","kk":"|Банк картасы|Жақында"}
 const payData={sbp:'https://c2c.cbrpay.ru/AS1I005D9R00NAG79BL9AJRC5OKA3C48',ru:[],world:[],usdt:[]}
 const payIntro={"ru":"Ваша поддержка — это новые маршруты и сочный контент в ваших лентах.","en":"Your support means new routes and fresh, vibrant content in your feeds.","vi":"Sự ủng hộ của bạn mang đến những hành trình mới và nội dung hấp dẫn trên bảng tin của bạn.","th":"การสนับสนุนของคุณทำให้มีเส้นทางใหม่ ๆ และคอนเทนต์โดนใจในฟีดของคุณ","lo":"ການສະໜັບສະໜູນຂອງທ່ານນຳມາເຊິ່ງເສັ້ນທາງໃໝ່ ແລະ ເນື້ອຫາທີ່ໜ້າສົນໃຈໃນຟີດຂອງທ່ານ","km":"ការគាំទ្ររបស់អ្នកនាំមកនូវផ្លូវធ្វើដំណើរថ្មីៗ និងមាតិកាដ៏ទាក់ទាញនៅលើហ្វីដរបស់អ្នក។","my":"သင့်အားပေးမှုကြောင့် ခရီးလမ်းကြောင်းသစ်တွေနဲ့ စိတ်ဝင်စားစရာ အကြောင်းအရာတွေကို သင့်ဖိဒ်မှာ မြင်တွေ့ရမှာပါ။","id":"Dukungan Anda menghadirkan rute baru dan konten seru di beranda Anda.","ms":"Sokongan anda membawa laluan baharu dan kandungan menarik ke suapan anda.","fil":"Dahil sa suporta ninyo, may mga bagong ruta at kapana-panabik na content sa feed ninyo.","zh-Hans":"有了你的支持，就有新的旅行路线，也有更多精彩内容出现在你的动态里。","zh-Hant":"有了你的支持，就有新的旅行路線，也有更多精彩內容出現在你的動態裡。","ja":"皆さんの応援が、新しい旅のルートと、フィードを彩るコンテンツにつながります。","ko":"여러분의 응원으로 새로운 여행길이 열리고 피드에 생생한 이야기가 더해집니다.","es":"Tu apoyo se traduce en nuevas rutas y contenido vibrante en tus redes.","pt":"Seu apoio traz novas rotas e conteúdo cheio de vida para o seu feed.","de":"Deine Unterstützung bringt neue Routen und spannende Inhalte in deinen Feed.","fr":"Votre soutien, c’est de nouveaux itinéraires et du contenu haut en couleur dans vos fils d’actualité.","it":"Il vostro sostegno porta nuovi itinerari e contenuti vivaci nei vostri feed.","nl":"Dankzij jullie steun zijn er nieuwe routes en boeiende verhalen in jullie feeds.","hi":"आपके सहयोग से नए सफ़र और आपकी फ़ीड में रोमांचक कहानियाँ आती हैं।","bn":"আপনাদের সমর্থন মানেই নতুন পথ আর আপনাদের ফিডে জমজমাট কনটেন্ট।","ur":"آپ کے تعاون سے نئے راستے کھلتے ہیں اور آپ کی فیڈ میں دلچسپ مواد آتا ہے۔","ar":"دعمكم يعني مسارات جديدة ومحتوى شيّقًا يظهر في خلاصاتكم.","tr":"Desteğiniz yeni rotalar ve akışınızda dopdolu içerikler demek.","he":"התמיכה שלכם מביאה מסלולים חדשים ותוכן מרתק לפיד שלכם.","kk":"Сіздердің қолдауларыңыз — жаңа бағыттар мен жаңалықтар таспаңыздағы тартымды контент."}
 function openSupport(){
  const [ru,world,soon,hint]=payLabels[L].split('|')
- const names={sbp:L==='ru'?'СБП':'SBP',ru,world,usdt:'USDT'}
+ const names=L==='ru'?{sbp:'СБП',ru,world,usdt:'USDT'}:{world,usdt:'USDT'}
  const icons={"sbp":"<svg aria-hidden=\"true\" width=\"26\" height=\"28\" viewBox=\"0 0 26 28\"><path fill=\"#8655ac\" d=\"M2 0L8 4V14L2 8Z\"/><path fill=\"#ef4864\" d=\"M2 8L8 14V24L2 28Z\"/><path fill=\"#80c342\" d=\"M8 4L16 9L11 12L8 10Z\"/><path fill=\"#00b6e2\" d=\"M8 24V18L19 11L24 14Z\"/><path fill=\"#ffca05\" d=\"M2 8L8 10L14 14L9 17Z\"/><path fill=\"#1abe86\" d=\"M11 12L16 9L24 14L19 17Z\"/></svg>","ru":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5H20Q22 5 22 7V17Q22 19 20 19H4Q2 19 2 17V7Q2 5 4 5ZM2 10H22M6 15H10\"/></svg>","world":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2Q3 12 12 22Q21 12 12 2\"/></svg>","usdt":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M7 7H17M12 7V18M7 11C0 14 24 14 17 11\"/></svg>"}
  show('<h2>'+txt[4]+'</h2><div id=payIntro>'+payIntro[L]+'</div><div id=support></div>')
  const list=box.querySelector('#support'), saved=get('payment'), mobile=matchMedia('(max-width:600px), (pointer:coarse) and (max-height:600px)').matches
@@ -2979,7 +2951,7 @@ function openSupport(){
   }
   head.onclick=()=>{put('payment',id);select(row,info.hidden,true)}
  }
- const first=[...list.children].find(r=>r.dataset.method===saved&&!r.firstElementChild.disabled)||list.firstElementChild
+ const first=[...list.children].find(r=>r.dataset.method===saved&&!r.firstElementChild.disabled)||[...list.children].find(r=>!r.firstElementChild.disabled)||list.firstElementChild
  select(first,true,false)
 }
 donate.onclick=openSupport
