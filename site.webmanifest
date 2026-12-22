@@ -1,12 +1,12 @@
 {
-  "name": "Dmitry Kot",
-  "short_name": "Dmitry Kot",
+  "name": "Dmitry Kotoff",
+  "short_name": "Dmitry Kotoff",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#12385e",
-  "theme_color": "#12385e",
+  "background_color": "#101010",
+  "theme_color": "#101010",
   "icons": [
     {
       "src": "icon-192.png",
