@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yLmYKfRt4pJckOTw8rnvCfNjFLZnYZn/1tXibMpH5LY=' 'sha256-Ih7cWXaAvGbCS8iaqrdN8Y37gS2AzEPxm1VDI9uSThs=' 'sha256-dCj0D1E556vtFhUJqO4uD2tKNk+NiHRA6roieVL70xM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src https://dmitrykot-api.franquicias-libertex.workers.dev; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width, initial-scale=1"><title>Дмитрий Кот</title><meta name="description" content="Dmitry Kot — traveller. Social profiles and contact."><link rel="preload" as="image" href="0.webp" fetchpriority="high"><meta name="theme-color" content="#12385e">
+<!doctype html><html lang="ru"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yLmYKfRt4pJckOTw8rnvCfNjFLZnYZn/1tXibMpH5LY=' 'sha256-Ih7cWXaAvGbCS8iaqrdN8Y37gS2AzEPxm1VDI9uSThs=' 'sha256-mqFqoEVWahE9vDdaTrjJ7r1vE2kVp+5IuVGA1lSo7LM='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src https://dmitrykot-api.franquicias-libertex.workers.dev; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width, initial-scale=1"><title>Дмитрий Кот</title><meta name="description" content="Dmitry Kot — traveller. Social profiles and contact."><link rel="preload" as="image" href="0.webp" fetchpriority="high"><meta name="theme-color" content="#12385e">
 <meta property="og:type" content="website"><meta property="og:title" content="Dmitry Kot"><meta property="og:url" content="https://dmitrykot.ru/"><meta property="og:description" content="Personal website">
 <meta property="og:image" content="https://dmitrykot.ru/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Portrait of Dmitry Kot">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Dmitry Kot"><meta name="twitter:description" content="Personal website"><meta name="twitter:image" content="https://dmitrykot.ru/share.jpg">
@@ -262,6 +262,31 @@ dialog:has(#choices,#support) h2{min-height:38px;margin:0;margin-inline-end:46px
 #box #choices button.active{background:#86f5dd;color:#053048;font-weight:650}
 #box #choices button.active:before{content:'✓'}
 dialog:has(#support){width:min(94vw,420px)}
+
+#support .payHead{display:flex;align-items:center;gap:12px;min-height:60px;padding:8px 10px 8px 15px;font-size:16px;font-weight:600;line-height:1.35;text-align:start}
+#support .payHead>svg{width:26px;height:28px;flex:none;margin:0}
+#support .payHead>span{flex:1;min-width:0}
+#support .payHead:has([aria-expanded=false]){cursor:pointer}
+#support button.payToggle{width:44px;height:44px;min-height:44px;flex:0 0 44px;padding:0;justify-content:center;border-radius:12px}
+#support button.payToggle svg{display:block;width:22px;height:22px;margin:0;color:#86f5dd;transition:transform .18s ease-out} #support button.payToggle[aria-expanded=true] svg{transform:rotate(180deg)}
+#support .payInfo{padding:0 10px 10px}
+#support .payInfo:not([hidden]){display:grid;gap:8px}
+#support .payCard{box-sizing:border-box;min-width:0;text-align:start;border-radius:13px;padding:9px 10px 6px;border:1px solid #ffffff25;color:#fff}
+#support .payCard.alfa{background:#bd252c}
+#support .payCard.vtb{background:#1454ad}
+#support .payCard.holder{background:#174450}
+#support .payBank{font-size:14px;font-weight:600;line-height:1.25}
+#support .holder .payBank{color:#c7e4e6;font-weight:500;font-size:12px}
+#support .payLine{display:flex;align-items:center;gap:6px;min-width:0}
+#support .payValue{font-size:clamp(13px,4.2vw,18px);font-variant-numeric:tabular-nums;font-weight:650;line-height:1.3;letter-spacing:0;white-space:nowrap;user-select:text}
+#support .holder .payValue{font-size:clamp(12px,3.8vw,16px)}
+#support button.payCopy{width:44px;height:44px;min-height:44px;flex:0 0 44px;margin-inline-start:auto;padding:0;justify-content:center;border-radius:10px;color:#fff}
+#support button.payCopy svg{width:20px;height:20px;margin:0;border-radius:0;background:none;stroke:currentColor}
+#support button.payCopy:hover,#support button.payCopy.copied{background:#ffffff24}
+#support :is(.payCopy,.payToggle):focus-visible{outline:2px solid #fff;outline-offset:-3px}
+#support .payStatus{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:360px){#support .payHead{padding:6px 6px 6px 10px;gap:8px;font-size:14px}#support .payInfo{padding-inline:7px}#support .payCard{padding-inline:8px}}
+
 #payIntro{font-size:15px;line-height:1.35;color:#c7e4e6;text-align:center;margin:6px 0 16px}
 #support{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
 #support>div{background:#86f5dd0c;border:1px solid #86f5dd80;border-radius:17px}
@@ -2896,27 +2921,71 @@ window.addEventListener('blur',resetHold);document.addEventListener('visibilityc
 lang.onclick=e=>{if(swallowTap&&e.detail!==0){swallowTap=false;e.preventDefault();return}show('<h2>'+langNames[L]+'</h2><div id=choices></div>');for(let k of menuOrder){let d=db[k],el=document.createElement('button');el.lang=k;el.dir='auto';el.setAttribute('aria-pressed',String(k===L));el.textContent=d[0];if(k==L)el.className='active';el.onclick=()=>{D.close();L=k;put('language',L);render();paint();fit()};choices.append(el)}choices.querySelector(".active").scrollIntoView({block:"nearest"})};render()
 function show(s){box.innerHTML=s;D.showModal();const title=box.querySelector("h2");if(title){title.tabIndex=-1;title.focus({preventScroll:true})}}
 $('#close').innerHTML=path('M5 5l14 14M19 5L5 19');$('#close').setAttribute('aria-label','Close');$('#close').onclick=()=>D.close();const payLabels={"ru":"Карта РФ|Зарубежная карта|Скоро|Наведите камеру телефона на QR-код для перевода","en":"|Bank card|Soon","vi":"|Thẻ ngân hàng|Sắp có","th":"|บัตรธนาคาร|เร็ว ๆ นี้","lo":"|ບັດທະນາຄານ|ໄວໆນີ້","km":"|កាតធនាគារ|ឆាប់ៗនេះ","my":"|ဘဏ်ကတ်|မကြာမီ","id":"|Kartu bank|Segera","ms":"|Kad bank|Akan datang","fil":"|Bank card|Malapit na","zh-Hans":"|银行卡|即将开放","zh-Hant":"|銀行卡|即將開放","ja":"|銀行カード|近日対応","ko":"|은행 카드|준비 중","es":"|Tarjeta bancaria|Pronto","pt":"|Cartão bancário|Em breve","de":"|Bankkarte|Bald","fr":"|Carte bancaire|Bientôt","it":"|Carta bancaria|A breve","nl":"|Bankpas|Binnenkort","hi":"|बैंक कार्ड|जल्द ही","bn":"|ব্যাংক কার্ড|শীঘ্রই","ur":"|بینک کارڈ|جلد","ar":"|بطاقة بنكية|قريبًا","tr":"|Banka kartı|Yakında","he":"|כרטיס בנקאי|בקרוב","kk":"|Банк картасы|Жақында"}
-const payData={sbp:'https://c2c.cbrpay.ru/AS1I005D9R00NAG79BL9AJRC5OKA3C48',ru:[],world:[],usdt:[]}
-const payIntro={"ru":"Ваша поддержка — это новые маршруты и сочный контент в ваших лентах.","en":"Your support means new routes and fresh, vibrant content in your feeds.","vi":"Sự ủng hộ của bạn mang đến những hành trình mới và nội dung hấp dẫn trên bảng tin của bạn.","th":"การสนับสนุนของคุณทำให้มีเส้นทางใหม่ ๆ และคอนเทนต์โดนใจในฟีดของคุณ","lo":"ການສະໜັບສະໜູນຂອງທ່ານນຳມາເຊິ່ງເສັ້ນທາງໃໝ່ ແລະ ເນື້ອຫາທີ່ໜ້າສົນໃຈໃນຟີດຂອງທ່ານ","km":"ការគាំទ្ររបស់អ្នកនាំមកនូវផ្លូវធ្វើដំណើរថ្មីៗ និងមាតិកាដ៏ទាក់ទាញនៅលើហ្វីដរបស់អ្នក។","my":"သင့်အားပေးမှုကြောင့် ခရီးလမ်းကြောင်းသစ်တွေနဲ့ စိတ်ဝင်စားစရာ အကြောင်းအရာတွေကို သင့်ဖိဒ်မှာ မြင်တွေ့ရမှာပါ။","id":"Dukungan Anda menghadirkan rute baru dan konten seru di beranda Anda.","ms":"Sokongan anda membawa laluan baharu dan kandungan menarik ke suapan anda.","fil":"Dahil sa suporta ninyo, may mga bagong ruta at kapana-panabik na content sa feed ninyo.","zh-Hans":"有了你的支持，就有新的旅行路线，也有更多精彩内容出现在你的动态里。","zh-Hant":"有了你的支持，就有新的旅行路線，也有更多精彩內容出現在你的動態裡。","ja":"皆さんの応援が、新しい旅のルートと、フィードを彩るコンテンツにつながります。","ko":"여러분의 응원으로 새로운 여행길이 열리고 피드에 생생한 이야기가 더해집니다.","es":"Tu apoyo se traduce en nuevas rutas y contenido vibrante en tus redes.","pt":"Seu apoio traz novas rotas e conteúdo cheio de vida para o seu feed.","de":"Deine Unterstützung bringt neue Routen und spannende Inhalte in deinen Feed.","fr":"Votre soutien, c’est de nouveaux itinéraires et du contenu haut en couleur dans vos fils d’actualité.","it":"Il vostro sostegno porta nuovi itinerari e contenuti vivaci nei vostri feed.","nl":"Dankzij jullie steun zijn er nieuwe routes en boeiende verhalen in jullie feeds.","hi":"आपके सहयोग से नए सफ़र और आपकी फ़ीड में रोमांचक कहानियाँ आती हैं।","bn":"আপনাদের সমর্থন মানেই নতুন পথ আর আপনাদের ফিডে জমজমাট কনটেন্ট।","ur":"آپ کے تعاون سے نئے راستے کھلتے ہیں اور آپ کی فیڈ میں دلچسپ مواد آتا ہے۔","ar":"دعمكم يعني مسارات جديدة ومحتوى شيّقًا يظهر في خلاصاتكم.","tr":"Desteğiniz yeni rotalar ve akışınızda dopdolu içerikler demek.","he":"התמיכה שלכם מביאה מסלולים חדשים ותוכן מרתק לפיד שלכם.","kk":"Сіздердің қолдауларыңыз — жаңа бағыттар мен жаңалықтар таспаңыздағы тартымды контент."}
+const payData={ru:[
+ {bank:'Альфа-Банк',number:'2200152910078354',tone:'alfa'},
+ {bank:'ВТБ',number:'2200248871095831',tone:'vtb'}
+],world:[],usdt:[]}
+const payIntro={"ru":"Ваша поддержка — это новые маршруты и сочный контент в ваших лентах.","en":"Your support means new routes and fresh, vibrant content in your feeds.","vi":"Sự ủng hộ của bạn mang đến những hành trình mới và nội dung hấp dẫn trên bảng tin của bạn.","th":"การสนับสนุนของคุณทำให้มีเส้นทางใหม่ ๆ และคอนเทนต์โดนใจในฟีดของคุณ","lo":"ການສະໜັບສະໜູນຂອງທ່ານນຳມາເຊິ່ງເສັ້ນທາງໃໝ່ ແລະ ເນື້ອຫາທີ່ໜ້າສົນໃຈໃນຟີດຂອງທ່ານ","km":"ការគាំទ្ររបស់អ្នកនាំមកនូវផ្លូវធ្វើដំណើរថ្មីៗ និងមាតិកាដ៏ទាក់ទាញនៅលើហ្វីដរបស់អ្នក។","my":"သင့်အားပေးမှုကြောင့် ခရီးလမ်းကြောင်းသစ်တွေနဲ့ စိတ်ဝင်စားစရာ အကြောင်းအရာတွေကို သင့်ဖိဒ်မှာ မြင်တွေ့ရမှာပါ။","id":"Dukungan Anda menghadirkan rute baru dan konten seru di beranda Anda.","ms":"Sokongan anda membawa laluan baharu dan kandungan menarik ke suapan anda.","fil":"Dahil sa suporta ninyo, may mga bagong ruta at kapana-panabik na content sa feed ninyo.","zh-Hans":"有了你的支持，就有新的旅行路线，也有更多精彩内容出现在你的动态里。","zh-Hant":"有了你的支持，就有新的旅行路線，也有更多精彩內容出現在你的動態裡。","ja":"皆さんの応援が、新しい旅のルートと、フィードを彩るコンテンツにつながります。","ko":"여러분의 응원으로 새로운 여행길이 열리고 피드에 생생한 이야기가 더해집니다.","es":"Tu apoyo se traduce en nuevas rutas y contenido vibrante en tus redes.","pt":"Seu apoio traz novas rotas e conteúdo cheio de vida para o seu feed.","de":"Deine Unterstützung bringt neue Routen und spannende Inhalte in deinen Feed.","fr":"Votre soutien, c’est de nouveaux itinéraires et du contenu haut en couleur dans vos fils d’actualité.","it":"Il vostro sostegno porta nuovi itinerari e contenuti vivaci nei vostri feed.","nl":"Dankzij jullie steun zijn er nieuwe routes en boeiende verhalen in jullie feeds.","hi":"आपके सहयोग से नए सफ़र और आपकी फ़ीड में रोमांचक कहानियाँ आती हैं।","bn":"আপনাদের সমর্থন মানেই নতুন পথ আর আপনাদের ফিডে জমজমাট কনটেন্ট।","ur":"آپ کے تعاون سے نئے راستے کھلتے ہیں اور آپ کی فیڈ میں دلچسپ مواد آتا ہے۔","ar":"دعمكم يعني مسارات جديدة ومحتوى شيّقًا يظهر في خلاصاتكم.","tr":"Desteğiniz yeni rotalar ve akışınızda dopdolu içerikler demek.","he":"התמיכה שלכם מביאה מסלולים חדשים ותוכן מרתק לפיד שלכם.","kk":"Сіздердің қолдауларыңыз — жаңа бағыттар мен жаңалықтар таспаңыздағы тартымды контент."} 
+const payHolder='DMITRII KOTLIACHKOV'
+const payIcons={"ru":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5H20Q22 5 22 7V17Q22 19 20 19H4Q2 19 2 17V7Q2 5 4 5ZM2 10H22M6 15H10\"/></svg>","world":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2Q3 12 12 22Q21 12 12 2\"/></svg>","usdt":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M7 7H17M12 7V18M7 11C0 14 24 14 17 11\"/></svg>"}
+const payCopyIcon='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>'
+const payCheckIcon='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>'
+function payCopy(value,label){
+ const button=document.createElement('button')
+ button.type='button';button.className='payCopy'
+ button.title=label;button.setAttribute('aria-label',label);button.innerHTML=payCopyIcon
+ let timer
+ button.onclick=async()=>{
+  try{
+   if(!navigator.clipboard)throw Error('clipboard')
+   await navigator.clipboard.writeText(value)
+  }catch{
+   const field=document.createElement('textarea')
+   field.value=value;field.style.cssText='position:fixed;opacity:0;pointer-events:none;inset:0 auto auto 0';D.append(field)
+   field.focus({preventScroll:true});field.select();field.setSelectionRange(0,value.length)
+   let copied=false
+   try{copied=document.execCommand('copy')}catch{}
+   field.remove();button.focus({preventScroll:true})
+   if(!copied){prompt(label,value);return}
+  }
+  clearTimeout(timer);button.innerHTML=payCheckIcon;button.title='Скопировано'
+  button.setAttribute('aria-label','Скопировано');button.classList.add('copied')
+  const status=box.querySelector('.payStatus')
+  if(status)status.textContent='Скопировано'
+  timer=setTimeout(()=>{button.innerHTML=payCopyIcon;button.title=label;button.setAttribute('aria-label',label);button.classList.remove('copied');if(status)status.textContent=''},1500)
+ }
+ return button
+}
+function payField(label,value,copyValue,copyLabel,tone){
+ const panel=document.createElement('div')
+ panel.className='payCard '+tone
+ const title=document.createElement('div')
+ title.className='payBank';title.textContent=label
+ const line=document.createElement('div')
+ line.className='payLine'
+ const text=document.createElement('bdi')
+ text.className='payValue';text.dir='ltr';text.textContent=value
+ line.append(text,payCopy(copyValue,copyLabel));panel.append(title,line)
+ return panel
+}
 function openSupport(){
- const [ru,world,soon,hint]=payLabels[L].split('|')
- const names=L==='ru'?{sbp:'СБП',ru,world,usdt:'USDT'}:{world,usdt:'USDT'}
- const icons={"sbp":"<svg aria-hidden=\"true\" width=\"26\" height=\"28\" viewBox=\"0 0 26 28\"><path fill=\"#8655ac\" d=\"M2 0L8 4V14L2 8Z\"/><path fill=\"#ef4864\" d=\"M2 8L8 14V24L2 28Z\"/><path fill=\"#80c342\" d=\"M8 4L16 9L11 12L8 10Z\"/><path fill=\"#00b6e2\" d=\"M8 24V18L19 11L24 14Z\"/><path fill=\"#ffca05\" d=\"M2 8L8 10L14 14L9 17Z\"/><path fill=\"#1abe86\" d=\"M11 12L16 9L24 14L19 17Z\"/></svg>","ru":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5H20Q22 5 22 7V17Q22 19 20 19H4Q2 19 2 17V7Q2 5 4 5ZM2 10H22M6 15H10\"/></svg>","world":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2Q3 12 12 22Q21 12 12 2\"/></svg>","usdt":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M7 7H17M12 7V18M7 11C0 14 24 14 17 11\"/></svg>"}
+ const [ru,world,soon]=payLabels[L].split('|')
+ const names=L==='ru'?{ru,world,usdt:'USDT'}:{world,usdt:'USDT'}
  show('<h2>'+txt[4]+'</h2><div id=payIntro>'+payIntro[L]+'</div><div id=support></div>')
- const list=box.querySelector('#support'), saved=get('payment'), mobile=matchMedia('(max-width:600px), (pointer:coarse) and (max-height:600px)').matches
+ const list=box.querySelector('#support'),saved=get('payment')
  function select(row,expand,animate){
   const before=new Map([...list.children].map(r=>[r,r.getBoundingClientRect().top]))
   for(const r of list.children){
-   if(r.lastElementChild.className==='payInfo'){
+   const info=r.querySelector('.payInfo'),toggle=r.querySelector('.payToggle')
+   if(info&&toggle){
     const on=r===row&&expand
-    r.firstElementChild.setAttribute('aria-expanded',on)
-    r.lastElementChild.hidden=!on
+    toggle.setAttribute('aria-expanded',String(on));info.hidden=!on
    }
   }
   list.prepend(row)
   D.scrollTop=0
   if(animate){
-   row.firstElementChild.focus({preventScroll:true})
+   row.querySelector('.payToggle')?.focus({preventScroll:true})
    if(!matchMedia('(prefers-reduced-motion: reduce)').matches)for(const [r,y] of before){
     const dy=y-r.getBoundingClientRect().top
     if(dy)r.animate([{transform:'translateY('+dy+'px)'},{transform:'none'}],{duration:240,easing:'ease-out'})
@@ -2924,35 +2993,33 @@ function openSupport(){
   }
  }
  for(const [id,name] of Object.entries(names)){
-  const row=document.createElement('div'),direct=mobile&&id==='sbp',head=document.createElement(direct?'a':'button')
-  row.dataset.method=id
-  head.innerHTML=icons[id]+'<span>'+name+'</span>'
-  row.append(head);list.append(row)
-  if(!payData[id].length){head.disabled=true;head.innerHTML+='<small>'+soon+'</small>';continue}
-  if(direct){
-   head.href=payData.sbp
-   head.innerHTML+='<b aria-hidden="true">↗</b>'
-   head.onclick=()=>{put('payment',id);select(row,false,true)}
-   continue
+  const row=document.createElement('div')
+  row.dataset.method=id;list.append(row)
+  if(!payData[id].length){
+   const head=document.createElement('button')
+   head.type='button';head.disabled=true;head.innerHTML=payIcons[id]+'<span>'+name+'</span><small>'+soon+'</small>'
+   row.append(head);continue
   }
-  const info=document.createElement('div')
-  info.className='payInfo';info.hidden=true;info.id='pay-'+id
-  head.setAttribute('aria-controls',info.id);head.setAttribute('aria-expanded','false')
-  head.innerHTML+='<i aria-hidden="true"></i>'
-  row.append(info)
-  if(id==='sbp'){
-   const code=qrcode(0,'M');code.addData(payData.sbp);code.make()
-   info.innerHTML=code.createSvgTag(5,20)+'<p>'+hint+'</p>'
+  const head=document.createElement('div'),toggle=document.createElement('button'),info=document.createElement('div')
+  head.className='payHead';head.innerHTML=payIcons[id]+'<span>'+name+'</span>'
+  toggle.type='button';toggle.className='payToggle';toggle.setAttribute('aria-label',name);toggle.setAttribute('aria-controls','pay-'+id);toggle.setAttribute('aria-expanded','false');toggle.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>'
+  head.append(toggle);info.className='payInfo';info.hidden=true;info.id='pay-'+id;row.append(head,info)
+  if(id==='ru'){
+   for(const entry of payData.ru)info.append(payField(entry.bank,entry.number.match(/.{1,4}/g).join(' '),entry.number,'Копировать номер карты '+entry.bank,entry.tone))
+   info.append(payField('Получатель',payHolder,payHolder,'Копировать имя получателя','holder'))
+   const status=document.createElement('span');status.className='payStatus';status.setAttribute('role','status');info.append(status)
   }else for(const entry of payData[id]){
    const p=document.createElement('p'),value=document.createElement('bdi')
    value.dir='ltr';value.textContent=entry.number||entry.address
    p.append([entry.bank,entry.holder,entry.network].filter(Boolean).join(' · '),document.createElement('br'),value)
    info.append(p)
   }
-  head.onclick=()=>{put('payment',id);select(row,info.hidden,true)}
+  const choose=expand=>{put('payment',id);select(row,expand,true)}
+  toggle.onclick=()=>choose(info.hidden)
+  head.onclick=e=>{if(!toggle.contains(e.target)&&info.hidden)choose(true)}
  }
- const first=[...list.children].find(r=>r.dataset.method===saved&&!r.firstElementChild.disabled)||[...list.children].find(r=>!r.firstElementChild.disabled)||list.firstElementChild
- select(first,true,false)
+ const first=[...list.children].find(r=>r.dataset.method===saved&&r.querySelector('.payToggle'))||[...list.children].find(r=>r.querySelector('.payToggle'))||list.firstElementChild
+ if(first)select(first,true,false)
 }
 donate.onclick=openSupport
 
