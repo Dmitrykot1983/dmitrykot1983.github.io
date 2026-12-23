@@ -1,4 +1,4 @@
-<!doctype html><html lang="ar" dir="rtl"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yLmYKfRt4pJckOTw8rnvCfNjFLZnYZn/1tXibMpH5LY=' 'sha256-Ih7cWXaAvGbCS8iaqrdN8Y37gS2AzEPxm1VDI9uSThs=' 'sha256-2qYJz5sSSy0EkWJnVzH9EdGX5iSyhBNgWlBlEdG0ro0='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src https://dmitrykot-api.franquicias-libertex.workers.dev; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width, initial-scale=1"><title>Dmitry Kotlyachkov — رحلاتي</title><meta name="description" content="بدأت من جديد في سن ٤٣. نقيب متقاعد في شرطة المرور. رحّالة بالفطرة. أستكشف العالم وأشاركه معكم."><link rel="preload" as="image" href="/kotoff.webp" fetchpriority="high"><meta name="theme-color" content="#101010">
+<!doctype html><html lang="ar" dir="rtl"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yLmYKfRt4pJckOTw8rnvCfNjFLZnYZn/1tXibMpH5LY=' 'sha256-Ih7cWXaAvGbCS8iaqrdN8Y37gS2AzEPxm1VDI9uSThs=' 'sha256-eMPbUlEfrcH4SQJFdgNKK7y0zR+25oyb1ok9b8GiIuk='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src https://dmitrykot-api.franquicias-libertex.workers.dev; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width, initial-scale=1"><title>Dmitry Kotlyachkov — رحلاتي</title><meta name="description" content="بدأت من جديد في سن ٤٣. نقيب متقاعد في شرطة المرور. رحّالة بالفطرة. أستكشف العالم وأشاركه معكم."><link rel="preload" as="image" href="/kotoff.webp" fetchpriority="high"><meta name="theme-color" content="#101010">
 <link rel="canonical" href="https://dmitrykot.ru/ar/">
 <link rel="alternate" hreflang="ru" href="https://dmitrykot.ru/ru/">
 <link rel="alternate" hreflang="en" href="https://dmitrykot.ru/en/">
@@ -653,6 +653,39 @@ body[data-scene] main aside p{line-height:1.3}}
 @media(max-height:620px) and (orientation:portrait),(orientation:landscape) and (max-height:410px){
 body[data-scene] main aside{--name-gap:3px;--bio-gap:6px;--icons-gap:7px}
 body[data-scene] main aside p{line-height:1.22}}
+</style><style>
+dialog[open]:has(#support){width:min(94vw,424px);max-height:94dvh;padding:0;overflow:hidden;background:#101010;color:white;border:1px solid #ffffff27;box-shadow:0 12px 64px #0007;border-radius:22px}
+dialog:has(#support)::backdrop{background:#05050791;backdrop-filter:blur(8px)}
+dialog[open]:has(#support) #box{box-sizing:border-box;max-height:calc(94dvh - 2px);overflow-y:auto;overscroll-behavior:contain;scrollbar-color:#555 transparent;scrollbar-width:thin;padding:0 20px 17px}
+dialog[open]:has(#support) #close{z-index:3;background:#242424;color:#fff;border:1px solid #ffffff30;box-shadow:none}
+dialog[open]:has(#support) #box h2{position:sticky;top:0;z-index:2;box-sizing:content-box;background:#101010;margin:0;padding:var(--pad) 42px 5px;font-size:clamp(20px,5.6vw,26px);overflow-wrap:anywhere}
+#box #payIntro{font-size:14px;line-height:1.45;max-width:330px;margin:1px auto 17px;color:#c3c4c6;text-wrap:balance}
+#box #support{gap:8px;direction:ltr}
+#box #support button.method{box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) 24px;align-items:center;gap:3px 4px;min-height:0;height:auto;margin:0;padding:10px 16px;border:1px solid #ffffff1b;border-radius:14px;background:linear-gradient(110deg,#252527,#1c1c1e);color:white;text-align:left;line-height:normal;cursor:pointer}
+#box #support button.method:active{filter:brightness(.85)}
+#box #support button.method:focus-visible{outline:2px solid #fff;outline-offset:-2px}
+#box #support .method .cap{display:flex;align-items:center;gap:7px;color:#e5e5e7;font-size:14px;line-height:19px;font-weight:600}
+#box #support .method .cap svg{width:17px;height:17px;stroke:none;flex:none}
+#box #support .method .amount{font:600 clamp(16px,5vw,20px)/25px system-ui,sans-serif;letter-spacing:.015em;font-variant-numeric:tabular-nums;white-space:nowrap;user-select:all;min-width:0}
+#box #support .method>svg{grid-column:2;grid-row:1/3;justify-self:end;width:20px;height:20px;stroke:#d6d6d8}
+#box #support .method.copied>svg{stroke:#99dfd7}
+#box #support .method.holder{border:0;background:none;margin:0 0 5px;padding:0 16px;gap:2px}
+#box #support .holder .cap{font-size:13px;color:#99dfd7;font-weight:500}
+#box #support .holder .amount{font-size:clamp(14px,4.55vw,19px);font-weight:700;letter-spacing:.005em}
+#box #support button.world{background:#19191b;border:1px solid #ffffff12;min-height:44px;margin:0;padding:9px 16px;color:#a6a6ac;font-size:13px;gap:8px;border-radius:14px}
+#box #support .world svg{width:17px;height:17px}
+#box #support .world small{padding:4px 9px}
+#box #support .method.usdt{position:relative;margin-top:14px}
+#box #support .usdt:before{content:"";position:absolute;top:-12px;left:0;right:0;height:1px;background:#ffffff30}
+#box #support .usdt .amount{font:600 clamp(13px,3.38vw,14px)/22px Consolas,monospace;white-space:normal;overflow-wrap:anywhere;word-break:break-all;text-wrap:balance;letter-spacing:0}
+#box #copyNote{display:block;color:#b9b9be;font:400 13px/1.45 system-ui,sans-serif;text-align:center;margin:13px auto 0}
+@media(max-width:405px){
+dialog[open]:has(#support) #box{padding-inline:12px}
+#box #support button.method,#box #support button.world{padding-inline:10px}
+#box #support .method .amount{font-size:clamp(15px,4.95vw,19px)}
+#box #support .holder .amount{font-size:clamp(13px,4.3vw,17px)}
+#box #support .usdt .amount{font-size:13px}}
+@media(max-height:705px){#box #support button.method:not(.holder){padding-block:7px}#box #payIntro{margin-bottom:10px}}
 </style><body data-scene="0" data-loading><script>setTimeout(()=>document.body.removeAttribute("data-loading"),12000)</script><main><article><header><button id=lang>AR</button><button id=qr aria-label="QR"></button></header>
 <button id=portrait><img src="/kotoff.webp" alt="Dmitry Kotlyachkov"></button><h1>Dmitry Kotlyachkov</h1></article><aside><p><span>بدأت من جديد في سن ٤٣.</span><span>نقيب متقاعد في شرطة المرور.</span><span>رحّالة بالفطرة.</span><span>أستكشف العالم وأشاركه معكم.</span></p>
 <section><div class=social><a target=_blank rel=noopener href="https://www.instagram.com/dmitry_lifeway/">Instagram</a><a target=_blank rel=noopener href="https://www.youtube.com/@dmitry_lifeway">YouTube</a><a target=_blank rel=noopener href="https://t.me/dmitry_lifeway8">Telegram</a>
@@ -3037,115 +3070,55 @@ const payData={ru:[
 ],world:[],sbp:['+79222009600'],usdt:['TW73cs4putRn3ouMmqREKSFFQZnJdCn1hU']}
 const payIntro={"ru":"Ваша поддержка — это новые маршруты и сочный контент в ваших лентах.","en":"Your support means new routes and fresh, vibrant content in your feeds.","vi":"Sự ủng hộ của bạn mang đến những hành trình mới và nội dung hấp dẫn trên bảng tin của bạn.","th":"การสนับสนุนของคุณทำให้มีเส้นทางใหม่ ๆ และคอนเทนต์โดนใจในฟีดของคุณ","lo":"ການສະໜັບສະໜູນຂອງທ່ານນຳມາເຊິ່ງເສັ້ນທາງໃໝ່ ແລະ ເນື້ອຫາທີ່ໜ້າສົນໃຈໃນຟີດຂອງທ່ານ","km":"ការគាំទ្ររបស់អ្នកនាំមកនូវផ្លូវធ្វើដំណើរថ្មីៗ និងមាតិកាដ៏ទាក់ទាញនៅលើហ្វីដរបស់អ្នក។","my":"သင့်အားပေးမှုကြောင့် ခရီးလမ်းကြောင်းသစ်တွေနဲ့ စိတ်ဝင်စားစရာ အကြောင်းအရာတွေကို သင့်ဖိဒ်မှာ မြင်တွေ့ရမှာပါ။","id":"Dukungan Anda menghadirkan rute baru dan konten seru di beranda Anda.","ms":"Sokongan anda membawa laluan baharu dan kandungan menarik ke suapan anda.","fil":"Dahil sa suporta ninyo, may mga bagong ruta at kapana-panabik na content sa feed ninyo.","zh-Hans":"有了你的支持，就有新的旅行路线，也有更多精彩内容出现在你的动态里。","zh-Hant":"有了你的支持，就有新的旅行路線，也有更多精彩內容出現在你的動態裡。","ja":"皆さんの応援が、新しい旅のルートと、フィードを彩るコンテンツにつながります。","ko":"여러분의 응원으로 새로운 여행길이 열리고 피드에 생생한 이야기가 더해집니다.","es":"Tu apoyo se traduce en nuevas rutas y contenido vibrante en tus redes.","pt":"Seu apoio traz novas rotas e conteúdo cheio de vida para o seu feed.","de":"Deine Unterstützung bringt neue Routen und spannende Inhalte in deinen Feed.","fr":"Votre soutien, c’est de nouveaux itinéraires et du contenu haut en couleur dans vos fils d’actualité.","it":"Il vostro sostegno porta nuovi itinerari e contenuti vivaci nei vostri feed.","nl":"Dankzij jullie steun zijn er nieuwe routes en boeiende verhalen in jullie feeds.","hi":"आपके सहयोग से नए सफ़र और आपकी फ़ीड में रोमांचक कहानियाँ आती हैं।","bn":"আপনাদের সমর্থন মানেই নতুন পথ আর আপনাদের ফিডে জমজমাট কনটেন্ট।","ur":"آپ کے تعاون سے نئے راستے کھلتے ہیں اور آپ کی فیڈ میں دلچسپ مواد آتا ہے۔","ar":"دعمكم يعني مسارات جديدة ومحتوى شيّقًا يظهر في خلاصاتكم.","tr":"Desteğiniz yeni rotalar ve akışınızda dopdolu içerikler demek.","he":"התמיכה שלכם מביאה מסלולים חדשים ותוכן מרתק לפיד שלכם.","kk":"Сіздердің қолдауларыңыз — жаңа бағыттар мен жаңалықтар таспаңыздағы тартымды контент."} 
 const payHolder='DMITRII KOTLIACHKOV'
-const payIcons={"ru":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 5H20Q22 5 22 7V17Q22 19 20 19H4Q2 19 2 17V7Q2 5 4 5ZM2 10H22M6 15H10\"/></svg>","world":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M2 12H22M12 2Q3 12 12 22Q21 12 12 2\"/></svg>","usdt":"<svg aria-hidden=\"true\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M7 7H17M12 7V18M7 11C0 14 24 14 17 11\"/></svg>"}
 const payCopyIcon='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>'
 const payCheckIcon='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg>'
 const copiedLabel={"ru":"Скопировано","en":"Copied","vi":"Đã sao chép","th":"คัดลอกแล้ว","lo":"ສຳເນົາແລ້ວ","km":"បានចម្លង","my":"ကူးယူပြီးပါပြီ","id":"Disalin","ms":"Disalin","fil":"Nakopya na","zh-Hans":"已复制","zh-Hant":"已複製","ja":"コピーしました","ko":"복사됨","es":"Copiado","pt":"Copiado","de":"Kopiert","fr":"Copié","it":"Copiato","nl":"Gekopieerd","hi":"कॉपी हो गया","bn":"কপি হয়েছে","ur":"کاپی ہو گیا","ar":"تم النسخ","tr":"Kopyalandı","he":"הועתק","kk":"Көшірілді"},copyLabel={"ru":"Копировать","en":"Copy","vi":"Sao chép","th":"คัดลอก","lo":"ສຳເນົາ","km":"ចម្លង","my":"ကူးယူရန်","id":"Salin","ms":"Salin","fil":"Kopyahin","zh-Hans":"复制","zh-Hant":"複製","ja":"コピー","ko":"복사","es":"Copiar","pt":"Copiar","de":"Kopieren","fr":"Copier","it":"Copia","nl":"Kopiëren","hi":"कॉपी करें","bn":"কপি করুন","ur":"کاپی کریں","ar":"نسخ","tr":"Kopyala","he":"העתקה","kk":"Көшіру"}
-payIcons.sbp='<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="5.5" y="2" width="13" height="20" rx="3"/><path d="M10 18h4"/></svg>'
-function payCopy(value,label){
- const button=document.createElement('button')
- button.type='button';button.className='payCopy'
- button.title=label;button.setAttribute('aria-label',label);button.innerHTML=payCopyIcon
- let timer
- button.onclick=async()=>{
-  try{
-   if(!navigator.clipboard)throw Error('clipboard')
-   await navigator.clipboard.writeText(value)
-  }catch{
-   const field=document.createElement('textarea')
-   field.value=value;field.style.cssText='position:fixed;opacity:0;pointer-events:none;inset:0 auto auto 0';D.append(field)
-   field.focus({preventScroll:true});field.select();field.setSelectionRange(0,value.length)
-   let copied=false
-   try{copied=document.execCommand('copy')}catch{}
-   field.remove();button.focus({preventScroll:true})
-   if(!copied){prompt(label,value);return}
-  }
-  clearTimeout(timer);button.innerHTML=payCheckIcon;button.title=copiedLabel[L]
-  button.setAttribute('aria-label',copiedLabel[L]);button.classList.add('copied')
-  const status=button.closest('.payCard').querySelector('.payStatus')
-  if(status)status.textContent=copiedLabel[L]
-  timer=setTimeout(()=>{button.innerHTML=payCopyIcon;button.title=label;button.setAttribute('aria-label',label);button.classList.remove('copied');if(status)status.textContent=''},1500)
- }
- return button
-}
-function payField(label,value,copyValue,copyLabel,tone){
- const panel=document.createElement('div')
- panel.className='payCard '+tone
- const title=document.createElement('div')
- title.className='payBank';title.textContent=label
- const line=document.createElement('div')
- line.className='payLine'
- const text=document.createElement('bdi')
- text.className='payValue';text.dir='ltr';text.textContent=value
- const live=document.createElement('span');live.className='payStatus';live.setAttribute('role','status');line.append(text,payCopy(copyValue,copyLabel));panel.append(title,line,live)
- return panel
-}
+const marks={"world":"<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.7\"><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"3\"/><path d=\"M2 10H22M6 15h5\"/></g></svg>","sbp":"<svg aria-hidden=\"true\" viewBox=\"-8 0 120 120\" fill=\"currentColor\"><path\n     d=\"M0 26.12l14.532 25.975v15.844L.017 93.863 0 26.12z\"\n     fill=\"#5B57A2\" /><path\n     d=\"M55.797 42.643l13.617-8.346 27.868-.026-41.485 25.414V42.643z\"\n     fill=\"#D90751\" /><path\n     d=\"M55.72 25.967l.077 34.39-14.566-8.95V0l14.49 25.967z\"\n     fill=\"#FAB718\" /><path\n     d=\"M97.282 34.271l-27.869.026-13.693-8.33L41.231 0l56.05 34.271z\"\n     fill=\"#ED6F26\" /><path\n     d=\"M55.797 94.007V77.322l-14.566-8.78.008 51.458 14.558-25.993z\"\n     fill=\"#63B22F\" /><path\n     d=\"M69.38 85.737L14.531 52.095 0 26.12l97.223 59.583-27.844.034z\"\n     fill=\"#1487C9\" /><path\n     d=\"M41.24 120l14.556-25.993 13.583-8.27 27.843-.034L41.24 120z\"\n     fill=\"#017F36\" /><path\n     d=\"M.017 93.863l41.333-25.32-13.896-8.526-12.922 7.922L.017 93.863z\"\n     fill=\"#984995\" /></svg>","usdt":"<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><circle cx=\"12\" cy=\"12\" r=\"12\" fill=\"#26a17b\"/><path fill=\"white\" d=\"M5 5h14v3H13.6v3.8h-3.2V8H5zM10.4 13h3.2v6h-3.2z\"/><ellipse cx=\"12\" cy=\"11.8\" rx=\"9\" ry=\"1.7\" fill=\"none\" stroke=\"white\" stroke-width=\"1\"/></svg>"}
 function openSupport(){
- const [ru,world,soon]=payLabels[L].split('|')
- Object.assign(payIcons,{"sbp":"<svg aria-hidden=\"true\" viewBox=\"-8 0 120 120\" fill=\"currentColor\"><path\n     d=\"M0 26.12l14.532 25.975v15.844L.017 93.863 0 26.12z\"\n     fill=\"#5B57A2\" /><path\n     d=\"M55.797 42.643l13.617-8.346 27.868-.026-41.485 25.414V42.643z\"\n     fill=\"#D90751\" /><path\n     d=\"M55.72 25.967l.077 34.39-14.566-8.95V0l14.49 25.967z\"\n     fill=\"#FAB718\" /><path\n     d=\"M97.282 34.271l-27.869.026-13.693-8.33L41.231 0l56.05 34.271z\"\n     fill=\"#ED6F26\" /><path\n     d=\"M55.797 94.007V77.322l-14.566-8.78.008 51.458 14.558-25.993z\"\n     fill=\"#63B22F\" /><path\n     d=\"M69.38 85.737L14.531 52.095 0 26.12l97.223 59.583-27.844.034z\"\n     fill=\"#1487C9\" /><path\n     d=\"M41.24 120l14.556-25.993 13.583-8.27 27.843-.034L41.24 120z\"\n     fill=\"#017F36\" /><path\n     d=\"M.017 93.863l41.333-25.32-13.896-8.526-12.922 7.922L.017 93.863z\"\n     fill=\"#984995\" /></svg>","alfa":"<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path fill-rule=\"evenodd\" d=\"M3 23v-3h18v3H3Zm1-6L9 3Q9.6 1 12 1t3 2l5 14h-4l-1-3H9l-1 3Zm6-6h4l-2-6Z\"/></svg>","vtb":"<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M5 4h19l-1.6 4h-19zm-2 6h19l-1.6 4h-19zm-2 6h19l-1.6 4h-19z\"/></svg>","usdt":"<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><circle cx=\"12\" cy=\"12\" r=\"12\" fill=\"#26a17b\"/><path fill=\"white\" d=\"M5 5h14v3H13.6v3.8h-3.2V8H5zM10.4 13h3.2v6h-3.2z\"/><ellipse cx=\"12\" cy=\"11.8\" rx=\"9\" ry=\"1.7\" fill=\"none\" stroke=\"white\" stroke-width=\"1\"/></svg>","world":"<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><g stroke=\"currentColor\" fill=\"none\" stroke-width=\"1.7\"><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"3\"/><path d=\"M2 10H22M6 15h5\"/></g></svg>"})
- const names=L==='ru'?{sbp:'СБП',alfa:payData.ru[0].bank,vtb:payData.ru[1].bank,world,usdt:'USDT (TRC-20)'}:{world,usdt:'USDT (TRC-20)'}
- show('<h2>'+txt[4]+'</h2><div id=payIntro>'+payIntro[L]+'</div><div id=support></div>')
- const list=box.querySelector('#support')
- const reduce=matchMedia('(prefers-reduced-motion: reduce)')
- let generation=0
- function slide(row,open){
-  const info=row.querySelector('.payInfo'),toggle=row.querySelector('.payToggle')
-  const h=info.getBoundingClientRect().height
-  info.motion?.cancel()
-  toggle.setAttribute('aria-expanded',String(open))
-  info.inert=!open
-  info.hidden=false
-  const dest=open?info.firstElementChild.getBoundingClientRect().height:0
-  if(reduce.matches||!info.animate||Math.abs(h-dest)<1){info.hidden=!open;info.motion=null;return Promise.resolve()}
-  const anim=info.animate([{height:h+'px'},{height:dest+'px'}],{duration:open?235:190,easing:'cubic-bezier(.25,.65,.3,1)',fill:'both'})
-  info.motion=anim
-  return anim.finished.then(()=>{
-   if(info.motion!==anim)return
-   info.hidden=!open;info.motion=null;anim.cancel()
-  },()=>{})
- }
- async function select(row,expand){
-  const ticket=++generation
-  if(!expand){slide(row,false);return}
-  const other=[...list.children].find(r=>r!==row&&r.querySelector('.payInfo:not([hidden])'))
-  if(other)await slide(other,false)
-  if(ticket!==generation||!list.isConnected||!D.open)return
-  await slide(row,true)
-  if(ticket===generation&&D.open&&row.isConnected)row.scrollIntoView({block:'nearest',behavior:reduce.matches?'instant':'smooth'})
- }
- if(L==='ru')list.append(payField('Получатель',payHolder,payHolder,'Копировать имя получателя','holder'))
- for(const [id,name] of Object.entries(names)){
-  const row=document.createElement('div')
-  row.dataset.method=id;list.append(row)
-  if(id==='world'&&!payData.world.length){
-   const head=document.createElement('button')
-   head.type='button';head.disabled=true;head.innerHTML=payIcons[id]+'<span>'+name+'</span><small>'+soon+'</small>'
-   row.append(head);continue
+ const [,world,soon]=payLabels[L].split('|')
+ const hint=L==='ru'?'Нажмите на реквизиты, чтобы скопировать':copyLabel[L]+' · USDT (TRC-20)'
+ show('<h2>'+txt[4]+'</h2><div id=payIntro>'+payIntro[L]+'</div><div id=support></div><output id=copyNote role=status></output>')
+ const list=box.querySelector('#support'),status=box.querySelector('#copyNote')
+ status.textContent=hint
+ let reset
+ function item(label,value,display,tone){
+  const btn=document.createElement('button')
+  btn.type='button';btn.className='method '+tone
+  btn.innerHTML='<span class="cap">'+(marks[tone]||'')+'</span><bdi dir="ltr" class="amount"></bdi>'+payCopyIcon
+  btn.firstChild.append(label);btn.children[1].textContent=display
+  btn.title=copyLabel[L]+' · '+label
+  btn.setAttribute('aria-label',btn.title+' '+display)
+  btn.onclick=async()=>{
+   try{await navigator.clipboard.writeText(value)}
+   catch{
+    const field=document.createElement('textarea')
+    field.value=value;field.style.cssText='position:fixed;opacity:0;inset:0 auto auto 0';D.append(field)
+    field.focus({preventScroll:true});field.select();field.setSelectionRange(0,value.length)
+    let ok=false
+    try{ok=document.execCommand('copy')}catch{}
+    field.remove();btn.focus({preventScroll:true})
+    if(!ok){prompt(btn.title,value);return}
+   }
+   clearTimeout(reset)
+   for(const other of list.querySelectorAll('.copied')){other.classList.remove('copied');other.lastElementChild.outerHTML=payCopyIcon}
+   btn.lastElementChild.outerHTML=payCheckIcon;btn.classList.add('copied')
+   status.textContent='✓ '+copiedLabel[L]
+   reset=setTimeout(()=>{btn.lastElementChild.outerHTML=payCopyIcon;btn.classList.remove('copied');status.textContent=hint},1800)
   }
-  const head=document.createElement('div'),toggle=document.createElement('button'),info=document.createElement('div')
-  head.className='payHead';head.innerHTML=payIcons[id]+'<span>'+name+'</span>'
-  toggle.type='button';toggle.className='payToggle';toggle.setAttribute('aria-label',name);toggle.setAttribute('aria-controls','pay-'+id);toggle.setAttribute('aria-expanded','false');toggle.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>'
-  head.append(toggle);info.className='payInfo';info.hidden=true;info.id='pay-'+id;row.append(head,info)
-  if(id==='alfa'||id==='vtb'){
-   const entry=payData.ru.find(e=>e.tone===id)
-   info.append(payField(entry.bank,entry.number.match(/.{1,4}/g).join(' '),entry.number,'Копировать номер карты '+entry.bank,id))
-  }else if(id==='sbp'||id==='usdt'){
-   const v=payData[id][0]
-   info.append(payField(id==='sbp'?'Номер телефона':'USDT · TRC-20',id==='sbp'?'+7 922 200-96-00':v,v,copyLabel[L]+' · '+name,id))
-
-  }else for(const entry of payData[id]){
-   const p=document.createElement('p'),value=document.createElement('bdi')
-   value.dir='ltr';value.textContent=entry.number||entry.address
-   p.append([entry.bank,entry.holder,entry.network].filter(Boolean).join(' · '),document.createElement('br'),value)
-   info.append(p)
-  }
-  const content=document.createElement('div')
-  content.className='payContent';content.append(...info.childNodes);info.append(content)
-  const choose=expand=>select(row,expand)
-  toggle.onclick=()=>choose(toggle.getAttribute('aria-expanded')!=='true')
-  head.onclick=e=>{if(!toggle.contains(e.target)&&info.hidden)choose(true)}
+  list.append(btn)
  }
- D.scrollTop=0
+ if(L==='ru'){
+  item('Получатель',payHolder,payHolder,'holder')
+  const phone=payData.sbp[0]
+  item('СБП',phone,phone.replace(/^(\+7)(\d{3})(\d{3})(\d{2})(\d{2})$/,'$1 $2 $3-$4-$5'),'sbp')
+  for(const entry of payData.ru)item(entry.bank,entry.number,entry.number.match(/.{1,4}/g).join(' '),entry.tone)
+ }
+ if(!payData.world.length){
+  const stub=document.createElement('button');stub.className='world';stub.disabled=true;stub.dir=document.documentElement.dir
+  stub.innerHTML=marks.world+'<span>'+world+'</span><small>'+soon+'</small>';list.append(stub)
+ }else for(const entry of payData.world)item(entry.bank||world,entry.number,entry.number.match(/.{1,4}/g).join(' '),'international')
+ item('USDT (TRC-20)',payData.usdt[0],payData.usdt[0],'usdt')
+ box.scrollTop=0;D.scrollTop=0
 }
 donate.onclick=openSupport
 
@@ -3401,6 +3374,27 @@ qr.setAttribute('aria-label',txt[5]);lang.setAttribute('aria-label',L=='ru'?'Я�
 }
 paint()
 
+function centerLocation(){
+ where.style.transform=''
+ if(where.hidden||!where.firstElementChild||innerHeight>innerWidth)return
+ const ctx=document.createElement('canvas').getContext('2d')
+ if(!ctx)return
+ function ink(el){
+  const style=getComputedStyle(el)
+  ctx.font=style.fontWeight+' '+style.fontSize+' '+style.fontFamily
+  const metrics=ctx.measureText(el.textContent)
+  const mark=document.createElement('span')
+  mark.style.cssText='all:initial;position:static;display:inline-block;width:0;height:0;vertical-align:baseline;padding:0;margin:0'
+  el.prepend(mark)
+  const base=mark.getBoundingClientRect().top
+  mark.remove()
+  return [base-metrics.actualBoundingBoxAscent,base+metrics.actualBoundingBoxDescent]
+ }
+ const name=ink($('h1')),bio=ink($('aside p span')),label=ink(where.lastChild)
+ const pin=where.firstChild.getBoundingClientRect()
+ const shift=(name[1]+bio[0]-Math.min(label[0],pin.top)-Math.max(label[1],pin.bottom))/2
+ if(Number.isFinite(shift))where.style.transform='translateY('+shift+'px)'
+}
 function fit(){let h=$('h1');$('aside').prepend(h)
 h.style.fontSize=''
 const limit=Math.min($('aside').clientWidth,innerWidth*.94)
@@ -3411,7 +3405,8 @@ if(!el.isConnected)continue
 el.style.fontSize=''
 let size=parseFloat(getComputedStyle(el).fontSize)
 while(size>10&&(el.scrollWidth>el.clientWidth+1||el.scrollHeight>el.clientHeight+1||el==$('p')&&[...el.children].some(n=>n.scrollWidth>n.clientWidth+1)))el.style.fontSize=(size-=.5)+'px'
-}}
+}
+centerLocation()}
 document.fonts.ready.then(fit)
 fit();addEventListener('resize',fit)
 
