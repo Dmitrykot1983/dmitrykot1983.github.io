@@ -52,6 +52,41 @@ main a#toSite{display:inline-flex;align-items:center;justify-content:center;min-
 #toSite svg{stroke:currentColor;fill:none;width:19px;height:19px;flex:none}
 main output{min-height:1.5em;margin:12px auto 16px}
 #toSite:active{transform:scale(.97)}
+</style><style>
+body{padding:max(16px,env(safe-area-inset-top)) 21px max(16px,env(safe-area-inset-bottom));display:grid;place-items:center}
+main{width:100%;max-width:410px}header{font-size:16px}header img{width:45px;height:45px}.language{--size:47px!important}.language span{font-size:15px}
+main h1{font-size:29px;letter-spacing:-.035em;margin:13px 0 6px}
+main p{color:#c3c4c6;font-size:14px;line-height:1.45;max-width:330px;margin-bottom:17px}
+main button:not(.world){background:linear-gradient(110deg,#252527,#1c1c1e);border:1px solid #ffffff1b;border-radius:14px;margin:8px 0 0;padding:10px 16px;gap:3px 4px;align-items:center}
+main button small{color:#e5e5e7;font-size:14px;line-height:19px;gap:7px}
+main button small svg{width:17px;height:17px}
+main button b{font-size:20px;line-height:25px;letter-spacing:.015em;font-weight:600}
+main button>svg{width:20px;stroke:#d6d6d8}
+main button.holder{border:0;background:none;margin:0 0 13px;padding:0 16px;gap:2px}
+main button.holder small{font-size:13px;color:#99dfd7;font-weight:500}
+main button.holder b{font-size:19px;font-weight:700;letter-spacing:.005em}
+main button.world{background:#19191b;border:1px solid #ffffff12;min-height:44px;margin-top:8px;padding:9px 16px;color:#a6a6ac;font-size:13px}
+button.world svg{width:17px;height:17px}
+main button.usdt{margin-top:22px}
+main button.usdt b{font:600 14px/22px Consolas,monospace;letter-spacing:0}
+main output{font-size:13px;color:#b9b9be;margin:13px auto 15px}
+main a#toSite{width:68%;min-height:49px;border:1px solid #ffffff80;background:linear-gradient(165deg,#383839,#1c1c1d 90%);box-shadow:inset 0 1px 2px #ffffff22,0 6px 16px #0003}
+
+main button:not(.world){grid-template-columns:minmax(0,1fr) 24px}
+main button.holder b{font-size:clamp(14px,4.55vw,19px)}
+main button b{font-size:clamp(16px,5vw,20px)}
+main button.usdt b{font-size:clamp(13px,3.38vw,14px);word-break:break-all;text-wrap:balance}
+main button.world span{min-width:0;overflow-wrap:anywhere}
+main a#toSite span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:385px){
+body{padding-inline:14px}
+main button:not(.world),main button.world{padding-inline:11px}
+main header{font-size:14px}
+main header img{width:38px;height:38px}
+main button.usdt b{font-size:13px}
+}
+@media(max-width:350px){main button.holder b{font-size:14px}main header a{gap:6px}main button.world{gap:6px}}
+@media(max-height:705px){main h1{margin-top:7px;font-size:26px}main p{margin-bottom:10px}main button:not(.holder,.world){padding-block:7px}main output{margin:10px auto}}
 </style><main hidden><header><a href="/ru/"><img src="/kotoff.webp" alt="" onerror="this.hidden=true">Dmitry Kotlyachkov</a><label class="language"><span></span><select aria-label="Language"><option value="ru">Русский</option><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="th">ไทย</option><option value="lo">ລາວ</option><option value="km">ខ្មែរ</option><option value="my">မြန်မာ</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="fil">Filipino</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="es">Español</option><option value="pt">Português</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="hi">हिन्दी</option><option value="bn">বাংলা</option><option value="ur">اردو</option><option value="ar">العربية</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="kk">Қазақша</option></select></label></header>
 <h1>На бензин</h1><p>Ваша поддержка — это новые маршруты и сочный контент в ваших лентах.</p>
 <button class="holder" aria-label="Скопировать имя получателя"><small>Получатель</small><b>DMITRII KOTLIACHKOV</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button>
@@ -72,8 +107,8 @@ main output{min-height:1.5em;margin:12px auto 16px}
      fill="#017F36" /><path
      d="M.017 93.863l41.333-25.32-13.896-8.526-12.922 7.922L.017 93.863z"
      fill="#984995" /></svg>СБП</small><b>+7 922 200-96-00</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button>
-<button class="alfa" aria-label="Скопировать номер карты Альфа-Банк"><small><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M3 23v-3h18v3H3Zm1-6L9 3Q9.6 1 12 1t3 2l5 14h-4l-1-3H9l-1 3Zm6-6h4l-2-6Z"/></svg>Альфа-Банк</small><b>2200 1529 1007 8354</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button>
-<button class="vtb" aria-label="Скопировать номер карты ВТБ"><small><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M5 4h19l-1.6 4h-19zm-2 6h19l-1.6 4h-19zm-2 6h19l-1.6 4h-19z"/></svg>ВТБ</small><b>2200 2488 7109 5831</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button>
+<button class="alfa" aria-label="Скопировать номер карты Альфа-Банк"><small>Альфа-Банк</small><b>2200 1529 1007 8354</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button>
+<button class="vtb" aria-label="Скопировать номер карты ВТБ"><small>ВТБ</small><b>2200 2488 7109 5831</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button>
 <button class="world" disabled><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><g stroke="currentColor" fill="none" stroke-width="1.7"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10H22M6 15h5"/></g></svg><span></span><em></em></button>
 <button class="usdt"><small><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="12" fill="#26a17b"/><path fill="white" d="M5 5h14v3H13.6v3.8h-3.2V8H5zM10.4 13h3.2v6h-3.2z"/><ellipse cx="12" cy="11.8" rx="9" ry="1.7" fill="none" stroke="white" stroke-width="1"/></svg>USDT (TRC-20)</small><b>TW73cs4putRn3ouMmqREKSFFQZnJdCn1hU</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button><output>Нажмите на карту или имя, чтобы скопировать</output><a id="toSite" href="/ru/"><svg aria-hidden="true" viewBox="0 0 24 24" stroke-linejoin="round"><path d="M3 10 12 3 21 10V21H15V14H9V21H3Z"/></svg><span>На сайт</span></a></main>
 <script>
