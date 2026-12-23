@@ -1,4 +1,4 @@
-<!doctype html><html lang="fil" dir="ltr"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yLmYKfRt4pJckOTw8rnvCfNjFLZnYZn/1tXibMpH5LY=' 'sha256-Ih7cWXaAvGbCS8iaqrdN8Y37gS2AzEPxm1VDI9uSThs=' 'sha256-lvmKBdeGthFdmBw2LnhSNT2LY2zAkTcFZq8N7GacG9E='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://dmitrykot-api.franquicias-libertex.workers.dev; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width, initial-scale=1"><title>Dmitry Kotlyachkov — Mga biyahe ko</title><meta name="description" content="Nagsimula akong muli sa edad na 43. Retiradong kapitan ng pulis-trapiko. Manlalakbay sa puso. Ibinabahagi ko ang mundo sa inyo."><link rel="preload" as="image" href="/kotoff.webp" fetchpriority="high"><meta name="theme-color" content="#101010">
+<!doctype html><html lang="fil" dir="ltr"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yLmYKfRt4pJckOTw8rnvCfNjFLZnYZn/1tXibMpH5LY=' 'sha256-Ih7cWXaAvGbCS8iaqrdN8Y37gS2AzEPxm1VDI9uSThs=' 'sha256-1Nykg7SlHTMUsJZoS5GfezWIrxA9z3FIRcqe9D02mwY='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://dmitrykot-api.franquicias-libertex.workers.dev; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width, initial-scale=1"><title>Dmitry Kotlyachkov — Mga biyahe ko</title><meta name="description" content="Nagsimula akong muli sa edad na 43. Retiradong kapitan ng pulis-trapiko. Manlalakbay sa puso. Ibinabahagi ko ang mundo sa inyo."><link rel="preload" as="image" href="/kotoff.webp" fetchpriority="high"><meta name="theme-color" content="#101010">
 <link rel="canonical" href="https://dmitrykot.ru/fil/">
 <link rel="alternate" hreflang="ru" href="https://dmitrykot.ru/ru/">
 <link rel="alternate" hreflang="en" href="https://dmitrykot.ru/en/">
@@ -686,6 +686,30 @@ dialog[open]:has(#support) #box{padding-inline:12px}
 #box #support .holder .amount{font-size:clamp(13px,4.3vw,17px)}
 #box #support .usdt .amount{font-size:13px}}
 @media(max-height:705px){#box #support button.method:not(.holder){padding-block:7px}#box #payIntro{margin-bottom:10px}}
+</style><style>
+dialog[open]:not(:has(#support)){background:#101010!important;color:#fff;border:1px solid #ffffff27!important;border-radius:22px;box-shadow:0 12px 64px #0007!important;scrollbar-color:#555 transparent;color-scheme:dark}
+dialog[open]::backdrop{background:#05050791!important;backdrop-filter:blur(8px)}
+dialog[open] #close{background:#242424!important;color:white;border:1px solid #ffffff30!important;box-shadow:none!important}
+dialog[open] #box :is(#copy,#send,#countries button,.manage button:not(#leave),#signin button,#loc:not(:has(#appearance))){background:linear-gradient(110deg,#252527,#1c1c1e);border:1px solid #ffffff1b;color:white;box-shadow:none}
+dialog[open] #box :is(#send,#countries button.on,.manage button.yes,#signin button,.manage button[aria-pressed=true]){color:#abede5;background:#25302f;border-color:#99dfd787}
+dialog[open] #box input{color:white;background:#202021;border-color:#ffffff30}
+dialog[open] #box :is(#results,#countries){scrollbar-color:#555 transparent}
+dialog[open] #box #results button{background:transparent;border:0;border-bottom:1px solid #ffffff24}
+dialog[open] #box #results button[aria-pressed=true]{color:#99dfd7}
+dialog[open] #box #results button:hover{background:#ffffff12}
+dialog[open] #box .manage input::placeholder{color:#bbb}
+dialog[open] #box #caption{color:#d5d5d7}
+dialog[open]:has(#choices){--pad:clamp(12px,2dvh,20px);padding:var(--pad);box-sizing:border-box;width:min(94vw,474px);max-width:96vw;max-height:94dvh;margin:auto;overflow:auto;font-family:system-ui,sans-serif}
+dialog[open]:has(#choices) #close{position:absolute;inset:auto;top:var(--pad);inset-inline-end:var(--pad);display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:38px;height:38px;min-height:0;padding:0;margin:0;border-radius:50%;cursor:pointer}
+dialog[open]:has(#choices) #close svg{grid-area:auto;justify-self:center;display:block;width:22px;height:22px;margin:0;fill:none;stroke:currentColor;stroke-width:1.8}
+dialog[open]:has(#choices) #box h2{display:flex;align-items:center;justify-content:center;text-align:center;min-height:38px;margin:0 46px;padding:0;line-height:1.16;font-size:clamp(17px,4.8vw,22px);font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere;outline:none}
+dialog[open] #box #choices{display:grid;direction:ltr;box-sizing:border-box;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:12px 0 0;padding:0 10px;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable both-edges;scrollbar-width:thin;scrollbar-color:#555 transparent;max-height:calc(92dvh - 2 * var(--pad) - 56px)}
+dialog[open] #box #choices button{box-sizing:border-box;display:flex;align-items:center;justify-content:center;min-width:0;width:100%;margin:0;padding:10px 4px;min-height:44px;height:auto;cursor:pointer;font:500 14px/1.3 system-ui,sans-serif;text-align:center;overflow-wrap:anywhere;background:linear-gradient(110deg,#252527,#1c1c1e);color:white;border:1px solid #ffffff1b;border-radius:14px;box-shadow:none}
+dialog[open] #box #choices button.active{background:#25302f;color:#abede5;font-weight:650;border-color:#99dfd787}
+dialog[open] #box #choices button:is(:hover,:focus-visible){border-color:#ffffff85}
+@media(min-width:390px){dialog[open] #box #choices{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:390px) and (max-width:649px){dialog[open] #box #choices{gap:6px}dialog[open] #box #choices button{font-size:13px;padding:5px 2px;min-height:48px}}
+@media(min-width:650px){dialog[open]:has(#choices){width:min(94vw,680px)}}
 </style><body data-scene="0" data-loading><script>setTimeout(()=>document.body.removeAttribute("data-loading"),12000)</script><main><article><header><button id=lang>FIL</button><button id=qr aria-label="QR"></button></header>
 <button id=portrait><img src="/kotoff.webp" alt="Dmitry Kotlyachkov"></button><h1>Dmitry Kotlyachkov</h1></article><aside><p><span>Nagsimula akong muli sa edad na 43.</span><span>Retiradong kapitan ng pulis-trapiko.</span><span>Manlalakbay sa puso.</span><span>Ibinabahagi ko ang mundo sa inyo.</span></p>
 <section><div class=social><a target=_blank rel=noopener href="https://www.instagram.com/dmitry_lifeway/">Instagram</a><a target=_blank rel=noopener href="https://www.youtube.com/@dmitry_lifeway">YouTube</a><a target=_blank rel=noopener href="https://t.me/dmitry_lifeway8">Telegram</a>
@@ -3061,7 +3085,21 @@ for(const type of ['pointerup','pointercancel','lostpointercapture'])lang.addEve
 lang.addEventListener('contextmenu',e=>{if(authenticated&&!owner)e.preventDefault()})
 function resetHold(){cancelHold();if(!owner)document.querySelector('#viewMode')?.remove()}
 window.addEventListener('blur',resetHold);document.addEventListener('visibilitychange',resetHold)
-lang.onclick=e=>{if(swallowTap&&e.detail!==0){swallowTap=false;e.preventDefault();return}show('<h2>'+langNames[L]+'</h2><div id=choices></div>');for(let k of menuOrder){let d=db[k],el=document.createElement('button');el.lang=k;el.dir='auto';el.setAttribute('aria-pressed',String(k===L));el.textContent=d[0];if(k==L)el.className='active';el.onclick=()=>{selectLanguage(k)};choices.append(el)}choices.querySelector(".active").scrollIntoView({block:"nearest"})};render()
+const languageTitles={"ru":"Русский","en":"English","vi":"Tiếng Việt","th":"ไทย","lo":"ລາວ","km":"ខ្មែរ","my":"မြန်မာ","id":"Bahasa Indonesia","ms":"Bahasa Melayu","fil":"Filipino","zh-Hans":"简体中文","zh-Hant":"繁體中文","ja":"日本語","ko":"한국어","es":"Español","pt":"Português","de":"Deutsch","fr":"Français","it":"Italiano","nl":"Nederlands","hi":"हिन्दी","bn":"বাংলা","ur":"اردو","ar":"العربية","tr":"Türkçe","he":"עברית","kk":"Қазақша"}
+function openLanguages(current,choose){
+ show('<h2>'+langNames[current]+'</h2><div id=choices></div>')
+ const choices=box.querySelector('#choices')
+ for(const k of menuOrder){
+  const el=document.createElement('button')
+  el.type='button';el.lang=k;el.dir='auto';el.setAttribute('aria-pressed',String(k===current))
+  el.textContent=languageTitles[k]
+  if(k===current)el.className='active'
+  el.onclick=()=>choose(k)
+  choices.append(el)
+ }
+ choices.querySelector('.active').scrollIntoView({block:'nearest'})
+}
+lang.onclick=e=>{if(swallowTap&&e.detail!==0){swallowTap=false;e.preventDefault();return}openLanguages(L,selectLanguage)};render()
 function show(s){box.innerHTML=s;D.showModal();const title=box.querySelector("h2");if(title){title.tabIndex=-1;title.focus({preventScroll:true})}}
 $('#close').innerHTML=path('M5 5l14 14M19 5L5 19');$('#close').setAttribute('aria-label','Close');$('#close').onclick=()=>D.close();const payLabels={"ru":"Карта РФ|Зарубежные карты|Скоро|Наведите камеру телефона на QR-код для перевода","en":"|Bank card|Soon","vi":"|Thẻ ngân hàng|Sắp có","th":"|บัตรธนาคาร|เร็ว ๆ นี้","lo":"|ບັດທະນາຄານ|ໄວໆນີ້","km":"|កាតធនាគារ|ឆាប់ៗនេះ","my":"|ဘဏ်ကတ်|မကြာမီ","id":"|Kartu bank|Segera","ms":"|Kad bank|Akan datang","fil":"|Bank card|Malapit na","zh-Hans":"|银行卡|即将开放","zh-Hant":"|銀行卡|即將開放","ja":"|銀行カード|近日対応","ko":"|은행 카드|준비 중","es":"|Tarjeta bancaria|Pronto","pt":"|Cartão bancário|Em breve","de":"|Bankkarte|Bald","fr":"|Carte bancaire|Bientôt","it":"|Carta bancaria|A breve","nl":"|Bankpas|Binnenkort","hi":"|बैंक कार्ड|जल्द ही","bn":"|ব্যাংক কার্ড|শীঘ্রই","ur":"|بینک کارڈ|جلد","ar":"|بطاقة بنكية|قريبًا","tr":"|Banka kartı|Yakında","he":"|כרטיס בנקאי|בקרוב","kk":"|Банк картасы|Жақында"}
 const payData={ru:[
@@ -3319,12 +3357,12 @@ land??=topojson.feature(world,world.objects.countries).features
 let c=atlas.getContext('2d'),proj=d3.geoOrthographic().translate([430,430]).scale(395).rotate([-90,-28]),geo=d3.geoPath(proj,c),names=new Intl.DisplayNames(L,{type:'region'}),selected='',anim,markers=[]
 function draw(){
 c.clearRect(0,0,860,860)
-let g=c.createRadialGradient(300,190,20,430,430,400);g.addColorStop(0,'#2ba5bd');g.addColorStop(1,'#062144')
-c.beginPath();c.arc(430,430,395,0,7);c.fillStyle=g;c.shadowColor='#69ffff';c.shadowBlur=22;c.fill();c.shadowBlur=0;c.strokeStyle='#89faff';c.lineWidth=3;c.stroke()
-c.beginPath();geo(d3.geoGraticule().step([15,15])());c.strokeStyle='#cdf6ff30';c.lineWidth=1;c.stroke()
-for(let f of land){let n=keys[codes.indexOf(+f.id)];c.beginPath();geo(f);c.fillStyle=n===selected?'#ffcd79':n?'#5ce8ca':'#739ab0';c.fill();c.strokeStyle='#123956';c.lineWidth=1.3;c.stroke()}
+let g=c.createRadialGradient(300,190,20,430,430,400);g.addColorStop(0,'#494c50');g.addColorStop(1,'#17181b')
+c.beginPath();c.arc(430,430,395,0,7);c.fillStyle=g;c.shadowColor='#ffffff40';c.shadowBlur=22;c.fill();c.shadowBlur=0;c.strokeStyle='#bebfc2';c.lineWidth=3;c.stroke()
+c.beginPath();geo(d3.geoGraticule().step([15,15])());c.strokeStyle='#ffffff25';c.lineWidth=1;c.stroke()
+for(let f of land){let n=keys[codes.indexOf(+f.id)];c.beginPath();geo(f);c.fillStyle=n===selected?'#ffcd79':n?'#99dfd7':'#73767c';c.fill();c.strokeStyle='#343538';c.lineWidth=1.3;c.stroke()}
 markers=[]
-for(let n of keys){let p=places[n];if(d3.geoDistance(p,proj.invert([430,430]))>1.55)continue;let [x,y]=proj(p);markers.push([x,y,n]);c.beginPath();c.arc(x,y,n===selected?12:7,0,7);c.fillStyle='#063450';c.fill();c.strokeStyle='white';c.lineWidth=4;c.stroke()}
+for(let n of keys){let p=places[n];if(d3.geoDistance(p,proj.invert([430,430]))>1.55)continue;let [x,y]=proj(p);markers.push([x,y,n]);c.beginPath();c.arc(x,y,n===selected?12:7,0,7);c.fillStyle='#151517';c.fill();c.strokeStyle='white';c.lineWidth=4;c.stroke()}
 }
 function focus(n){cancelAnimationFrame(anim);selected=n;caption.textContent=names.of(n);Array.from(countries.children).forEach((el,i)=>el.classList.toggle('on',keys[i]==n));let [x,y]=proj.rotate(),[u,v]=places[n],start=performance.now(),delta=((-u-x+540)%360)-180
 function frame(now){let t=1-(1-Math.min(1,(now-start)/650))**3;proj.rotate([x+delta*t,y-(v+y)*t]);draw();if(t<1)anim=requestAnimationFrame(frame)}anim=requestAnimationFrame(frame)}

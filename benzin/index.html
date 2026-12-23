@@ -87,7 +87,37 @@ main button.usdt b{font-size:13px}
 }
 @media(max-width:350px){main button.holder b{font-size:14px}main header a{gap:6px}main button.world{gap:6px}}
 @media(max-height:705px){main h1{margin-top:7px;font-size:26px}main p{margin-bottom:10px}main button:not(.holder,.world){padding-block:7px}main output{margin:10px auto}}
-</style><main hidden><header><a href="/ru/"><img src="/kotoff.webp" alt="" onerror="this.hidden=true">Dmitry Kotlyachkov</a><label class="language"><span></span><select aria-label="Language"><option value="ru">Русский</option><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="th">ไทย</option><option value="lo">ລາວ</option><option value="km">ខ្មែរ</option><option value="my">မြန်မာ</option><option value="id">Bahasa Indonesia</option><option value="ms">Bahasa Melayu</option><option value="fil">Filipino</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="es">Español</option><option value="pt">Português</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="hi">हिन्दी</option><option value="bn">বাংলা</option><option value="ur">اردو</option><option value="ar">العربية</option><option value="tr">Türkçe</option><option value="he">עברית</option><option value="kk">Қазақша</option></select></label></header>
+</style><style>
+dialog[open]:not(:has(#support)){background:#101010!important;color:#fff;border:1px solid #ffffff27!important;border-radius:22px;box-shadow:0 12px 64px #0007!important;scrollbar-color:#555 transparent;color-scheme:dark}
+dialog[open]::backdrop{background:#05050791!important;backdrop-filter:blur(8px)}
+dialog[open] #close{background:#242424!important;color:white;border:1px solid #ffffff30!important;box-shadow:none!important}
+dialog[open] #box :is(#copy,#send,#countries button,.manage button:not(#leave),#signin button,#loc:not(:has(#appearance))){background:linear-gradient(110deg,#252527,#1c1c1e);border:1px solid #ffffff1b;color:white;box-shadow:none}
+dialog[open] #box :is(#send,#countries button.on,.manage button.yes,#signin button,.manage button[aria-pressed=true]){color:#abede5;background:#25302f;border-color:#99dfd787}
+dialog[open] #box input{color:white;background:#202021;border-color:#ffffff30}
+dialog[open] #box :is(#results,#countries){scrollbar-color:#555 transparent}
+dialog[open] #box #results button{background:transparent;border:0;border-bottom:1px solid #ffffff24}
+dialog[open] #box #results button[aria-pressed=true]{color:#99dfd7}
+dialog[open] #box #results button:hover{background:#ffffff12}
+dialog[open] #box .manage input::placeholder{color:#bbb}
+dialog[open] #box #caption{color:#d5d5d7}
+dialog[open]:has(#choices){--pad:clamp(12px,2dvh,20px);padding:var(--pad);box-sizing:border-box;width:min(94vw,474px);max-width:96vw;max-height:94dvh;margin:auto;overflow:auto;font-family:system-ui,sans-serif}
+dialog[open]:has(#choices) #close{position:absolute;inset:auto;top:var(--pad);inset-inline-end:var(--pad);display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:38px;height:38px;min-height:0;padding:0;margin:0;border-radius:50%;cursor:pointer}
+dialog[open]:has(#choices) #close svg{grid-area:auto;justify-self:center;display:block;width:22px;height:22px;margin:0;fill:none;stroke:currentColor;stroke-width:1.8}
+dialog[open]:has(#choices) #box h2{display:flex;align-items:center;justify-content:center;text-align:center;min-height:38px;margin:0 46px;padding:0;line-height:1.16;font-size:clamp(17px,4.8vw,22px);font-weight:700;letter-spacing:-.02em;overflow-wrap:anywhere;outline:none}
+dialog[open] #box #choices{display:grid;direction:ltr;box-sizing:border-box;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:12px 0 0;padding:0 10px;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable both-edges;scrollbar-width:thin;scrollbar-color:#555 transparent;max-height:calc(92dvh - 2 * var(--pad) - 56px)}
+dialog[open] #box #choices button{box-sizing:border-box;display:flex;align-items:center;justify-content:center;min-width:0;width:100%;margin:0;padding:10px 4px;min-height:44px;height:auto;cursor:pointer;font:500 14px/1.3 system-ui,sans-serif;text-align:center;overflow-wrap:anywhere;background:linear-gradient(110deg,#252527,#1c1c1e);color:white;border:1px solid #ffffff1b;border-radius:14px;box-shadow:none}
+dialog[open] #box #choices button.active{background:#25302f;color:#abede5;font-weight:650;border-color:#99dfd787}
+dialog[open] #box #choices button:is(:hover,:focus-visible){border-color:#ffffff85}
+@media(min-width:390px){dialog[open] #box #choices{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:390px) and (max-width:649px){dialog[open] #box #choices{gap:6px}dialog[open] #box #choices button{font-size:13px;padding:5px 2px;min-height:48px}}
+@media(min-width:650px){dialog[open]:has(#choices){width:min(94vw,680px)}}
+</style><style>
+main header button.language{border-radius:50%!important;background:linear-gradient(155deg,#ffffff22,#ffffff0b 82%),#171717;margin:0;border:1px solid #ffffff36;min-height:0;gap:0}
+main header button.language span{font:650 15px/1 system-ui,sans-serif}
+main #toSite{box-sizing:border-box}
+main a#toSite span{text-wrap:balance}
+body:has(dialog[open]){overflow:hidden}
+</style><main hidden><header><a href="/ru/"><img src="/kotoff.webp" alt="" onerror="this.hidden=true">Dmitry Kotlyachkov</a><button class="language" type="button" aria-haspopup="dialog"><span></span></button></header>
 <h1>На бензин</h1><p>Ваша поддержка — это новые маршруты и сочный контент в ваших лентах.</p>
 <button class="holder" aria-label="Скопировать имя получателя"><small>Получатель</small><b>DMITRII KOTLIACHKOV</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button>
 <button class="sbp" aria-label="Скопировать номер телефона для СБП"><small><svg aria-hidden="true" viewBox="-8 0 120 120" fill="currentColor"><path
@@ -110,7 +140,7 @@ main button.usdt b{font-size:13px}
 <button class="alfa" aria-label="Скопировать номер карты Альфа-Банк"><small>Альфа-Банк</small><b>2200 1529 1007 8354</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button>
 <button class="vtb" aria-label="Скопировать номер карты ВТБ"><small>ВТБ</small><b>2200 2488 7109 5831</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button>
 <button class="world" disabled><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><g stroke="currentColor" fill="none" stroke-width="1.7"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10H22M6 15h5"/></g></svg><span></span><em></em></button>
-<button class="usdt"><small><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="12" fill="#26a17b"/><path fill="white" d="M5 5h14v3H13.6v3.8h-3.2V8H5zM10.4 13h3.2v6h-3.2z"/><ellipse cx="12" cy="11.8" rx="9" ry="1.7" fill="none" stroke="white" stroke-width="1"/></svg>USDT (TRC-20)</small><b>TW73cs4putRn3ouMmqREKSFFQZnJdCn1hU</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button><output>Нажмите на карту или имя, чтобы скопировать</output><a id="toSite" href="/ru/"><svg aria-hidden="true" viewBox="0 0 24 24" stroke-linejoin="round"><path d="M3 10 12 3 21 10V21H15V14H9V21H3Z"/></svg><span>На сайт</span></a></main>
+<button class="usdt"><small><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="12" fill="#26a17b"/><path fill="white" d="M5 5h14v3H13.6v3.8h-3.2V8H5zM10.4 13h3.2v6h-3.2z"/><ellipse cx="12" cy="11.8" rx="9" ry="1.7" fill="none" stroke="white" stroke-width="1"/></svg>USDT (TRC-20)</small><b>TW73cs4putRn3ouMmqREKSFFQZnJdCn1hU</b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M5 16a2 2 0 0 1-2-2V6a3 3 0 0 1 3-3h8a2 2 0 0 1 2 2"/></svg></button><output>Нажмите на карту или имя, чтобы скопировать</output><a id="toSite" href="/ru/"><svg aria-hidden="true" viewBox="0 0 24 24" stroke-linejoin="round"><path d="M3 10 12 3 21 10V21H15V14H9V21H3Z"/></svg><span>Сайт Дмитрия</span></a></main><dialog id="languageDialog" aria-labelledby="menuHeading"><button type="button" id="close" aria-label="Close"><svg viewBox="0 0 24 24" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div id="box"></div></dialog>
 <script>
 const statusLine=document.querySelector('output');let reset
 const data={"ru":["Поддержать","Ваша поддержка — это новые маршруты и сочный контент в ваших лентах.","Копировать","Скопировано"],"en":["Support","Your support means new routes and fresh, vibrant content in your feeds.","Copy","Copied"],"vi":["Ủng hộ","Sự ủng hộ của bạn mang đến những hành trình mới và nội dung hấp dẫn trên bảng tin của bạn.","Sao chép","Đã sao chép"],"th":["สนับสนุน","การสนับสนุนของคุณทำให้มีเส้นทางใหม่ ๆ และคอนเทนต์โดนใจในฟีดของคุณ","คัดลอก","คัดลอกแล้ว"],"lo":["ສະໜັບສະໜູນ","ການສະໜັບສະໜູນຂອງທ່ານນຳມາເຊິ່ງເສັ້ນທາງໃໝ່ ແລະ ເນື້ອຫາທີ່ໜ້າສົນໃຈໃນຟີດຂອງທ່ານ","ສຳເນົາ","ສຳເນົາແລ້ວ"],"km":["គាំទ្រ","ការគាំទ្ររបស់អ្នកនាំមកនូវផ្លូវធ្វើដំណើរថ្មីៗ និងមាតិកាដ៏ទាក់ទាញនៅលើហ្វីដរបស់អ្នក។","ចម្លង","បានចម្លង"],"my":["အားပေးရန်","သင့်အားပေးမှုကြောင့် ခရီးလမ်းကြောင်းသစ်တွေနဲ့ စိတ်ဝင်စားစရာ အကြောင်းအရာတွေကို သင့်ဖိဒ်မှာ မြင်တွေ့ရမှာပါ။","ကူးယူရန်","ကူးယူပြီးပါပြီ"],"id":["Dukung","Dukungan Anda menghadirkan rute baru dan konten seru di beranda Anda.","Salin","Disalin"],"ms":["Sokong","Sokongan anda membawa laluan baharu dan kandungan menarik ke suapan anda.","Salin","Disalin"],"fil":["Suportahan","Dahil sa suporta ninyo, may mga bagong ruta at kapana-panabik na content sa feed ninyo.","Kopyahin","Nakopya na"],"zh-Hans":["支持我","有了你的支持，就有新的旅行路线，也有更多精彩内容出现在你的动态里。","复制","已复制"],"zh-Hant":["支持我","有了你的支持，就有新的旅行路線，也有更多精彩內容出現在你的動態裡。","複製","已複製"],"ja":["応援する","皆さんの応援が、新しい旅のルートと、フィードを彩るコンテンツにつながります。","コピー","コピーしました"],"ko":["후원하기","여러분의 응원으로 새로운 여행길이 열리고 피드에 생생한 이야기가 더해집니다.","복사","복사됨"],"es":["Apoyar","Tu apoyo se traduce en nuevas rutas y contenido vibrante en tus redes.","Copiar","Copiado"],"pt":["Apoiar","Seu apoio traz novas rotas e conteúdo cheio de vida para o seu feed.","Copiar","Copiado"],"de":["Unterstützen","Deine Unterstützung bringt neue Routen und spannende Inhalte in deinen Feed.","Kopieren","Kopiert"],"fr":["Soutenir","Votre soutien, c’est de nouveaux itinéraires et du contenu haut en couleur dans vos fils d’actualité.","Copier","Copié"],"it":["Sostieni","Il vostro sostegno porta nuovi itinerari e contenuti vivaci nei vostri feed.","Copia","Copiato"],"nl":["Steunen","Dankzij jullie steun zijn er nieuwe routes en boeiende verhalen in jullie feeds.","Kopiëren","Gekopieerd"],"hi":["सहयोग करें","आपके सहयोग से नए सफ़र और आपकी फ़ीड में रोमांचक कहानियाँ आती हैं।","कॉपी करें","कॉपी हो गया"],"bn":["সহায়তা করুন","আপনাদের সমর্থন মানেই নতুন পথ আর আপনাদের ফিডে জমজমাট কনটেন্ট।","কপি করুন","কপি হয়েছে"],"ur":["تعاون کریں","آپ کے تعاون سے نئے راستے کھلتے ہیں اور آپ کی فیڈ میں دلچسپ مواد آتا ہے۔","کاپی کریں","کاپی ہو گیا"],"ar":["ادعمني","دعمكم يعني مسارات جديدة ومحتوى شيّقًا يظهر في خلاصاتكم.","نسخ","تم النسخ"],"tr":["Destekle","Desteğiniz yeni rotalar ve akışınızda dopdolu içerikler demek.","Kopyala","Kopyalandı"],"he":["לתמיכה","התמיכה שלכם מביאה מסלולים חדשים ותוכן מרתק לפיד שלכם.","העתקה","הועתק"],"kk":["Қолдау","Сіздердің қолдауларыңыз — жаңа бағыттар мен жаңалықтар таспаңыздағы тартымды контент.","Көшіру","Көшірілді"]}
@@ -119,7 +149,27 @@ const langNames=Object.fromEntries(Object.keys(db).map((k,i)=>[k,'Язык|Langu
 function get(key){try{return localStorage.getItem('dk6.'+key)}catch{}}
 function pick(x){const s=String(x||'').toLowerCase().replaceAll('_','-'),k=s.split('-')[0];if(k==='zh')return /-hant\b/.test(s)||(!s.includes('-hans')&&/-(tw|hk|mo)\b/.test(s))?'zh-Hant':'zh-Hans';return k==='tl'?'fil':k==='in'?'id':k==='iw'?'he':Object.hasOwn(db,k)?k:null}
 function defaultLang(){return pick(get('language'))||[...(navigator.languages||[]),navigator.language].map(pick).find(Boolean)||'en'}
-const labels={"ru":"Карта РФ|Зарубежные карты|Скоро","en":"|Bank card|Soon","vi":"|Thẻ ngân hàng|Sắp có","th":"|บัตรธนาคาร|เร็ว ๆ นี้","lo":"|ບັດທະນາຄານ|ໄວໆນີ້","km":"|កាតធនាគារ|ឆាប់ៗនេះ","my":"|ဘဏ်ကတ်|မကြာမီ","id":"|Kartu bank|Segera","ms":"|Kad bank|Akan datang","fil":"|Bank card|Malapit na","zh-Hans":"|银行卡|即将开放","zh-Hant":"|銀行卡|即將開放","ja":"|銀行カード|近日対応","ko":"|은행 카드|준비 중","es":"|Tarjeta bancaria|Pronto","pt":"|Cartão bancário|Em breve","de":"|Bankkarte|Bald","fr":"|Carte bancaire|Bientôt","it":"|Carta bancaria|A breve","nl":"|Bankpas|Binnenkort","hi":"|बैंक कार्ड|जल्द ही","bn":"|ব্যাংক কার্ড|শীঘ্রই","ur":"|بینک کارڈ|جلد","ar":"|بطاقة بنكية|قريبًا","tr":"|Banka kartı|Yakında","he":"|כרטיס בנקאי|בקרוב","kk":"|Банк картасы|Жақында"};const siteLabels={"ru":"На сайт","en":"Visit website","vi":"Đến trang web","th":"ไปที่เว็บไซต์","lo":"ໄປທີ່ເວັບໄຊ","km":"ទៅកាន់គេហទំព័រ","my":"ဝဘ်ဆိုက်သို့","id":"Buka situs web","ms":"Ke laman web","fil":"Pumunta sa website","zh-Hans":"访问网站","zh-Hant":"前往網站","ja":"サイトへ","ko":"웹사이트로 이동","es":"Ir al sitio web","pt":"Ir para o site","de":"Zur Website","fr":"Voir le site","it":"Vai al sito","nl":"Naar de website","hi":"वेबसाइट पर जाएँ","bn":"ওয়েবসাইটে যান","ur":"ویب سائٹ پر جائیں","ar":"زيارة الموقع","tr":"Siteye git","he":"מעבר לאתר","kk":"Сайтқа өту"};const selector=document.querySelector('select')
+const labels={"ru":"Карта РФ|Зарубежные карты|Скоро","en":"|Bank card|Soon","vi":"|Thẻ ngân hàng|Sắp có","th":"|บัตรธนาคาร|เร็ว ๆ นี้","lo":"|ບັດທະນາຄານ|ໄວໆນີ້","km":"|កាតធនាគារ|ឆាប់ៗនេះ","my":"|ဘဏ်ကတ်|မကြာမီ","id":"|Kartu bank|Segera","ms":"|Kad bank|Akan datang","fil":"|Bank card|Malapit na","zh-Hans":"|银行卡|即将开放","zh-Hant":"|銀行卡|即將開放","ja":"|銀行カード|近日対応","ko":"|은행 카드|준비 중","es":"|Tarjeta bancaria|Pronto","pt":"|Cartão bancário|Em breve","de":"|Bankkarte|Bald","fr":"|Carte bancaire|Bientôt","it":"|Carta bancaria|A breve","nl":"|Bankpas|Binnenkort","hi":"|बैंक कार्ड|जल्द ही","bn":"|ব্যাংক কার্ড|শীঘ্রই","ur":"|بینک کارڈ|جلد","ar":"|بطاقة بنكية|قريبًا","tr":"|Banka kartı|Yakında","he":"|כרטיס בנקאי|בקרוב","kk":"|Банк картасы|Жақында"};const siteLabels={"ru":"Сайт Дмитрия","en":"Dmitry’s Website","vi":"Trang web của Dmitry","th":"เว็บไซต์ของ Dmitry","lo":"ເວັບໄຊຂອງ Dmitry","km":"គេហទំព័ររបស់ Dmitry","my":"Dmitry ၏ ဝဘ်ဆိုက်","id":"Situs web Dmitry","ms":"Laman web Dmitry","fil":"Website ni Dmitry","zh-Hans":"德米特里的个人网站","zh-Hant":"德米特里的個人網站","ja":"ドミトリーのサイト","ko":"드미트리의 웹사이트","es":"Sitio web de Dmitry","pt":"Site do Dmitry","de":"Dmitrys Website","fr":"Site de Dmitry","it":"Sito di Dmitry","nl":"Website van Dmitry","hi":"दिमित्री की वेबसाइट","bn":"দিমিত্রির ওয়েবসাইট","ur":"دمتری کی ویب سائٹ","ar":"موقع دميتري","tr":"Dmitry’nin sitesi","he":"האתר של דמיטרי","kk":"Дмитрийдің сайты"}
+const selector=document.querySelector('.language'),D=document.querySelector('#languageDialog'),box=document.querySelector('#box')
+const menuOrder=["ru","en","es","pt","de","fr","zh-Hans","zh-Hant","hi","ar","bn","id","ur","ja","vi","tr","fil","ko","th","it","my","ms","nl","kk","km","he","lo"];
+const languageTitles={"ru":"Русский","en":"English","vi":"Tiếng Việt","th":"ไทย","lo":"ລາວ","km":"ខ្មែរ","my":"မြန်မာ","id":"Bahasa Indonesia","ms":"Bahasa Melayu","fil":"Filipino","zh-Hans":"简体中文","zh-Hant":"繁體中文","ja":"日本語","ko":"한국어","es":"Español","pt":"Português","de":"Deutsch","fr":"Français","it":"Italiano","nl":"Nederlands","hi":"हिन्दी","bn":"বাংলা","ur":"اردو","ar":"العربية","tr":"Türkçe","he":"עברית","kk":"Қазақша"}
+function show(s){box.innerHTML=s;const title=box.querySelector('h2');title.id='menuHeading';title.tabIndex=-1;D.showModal();title.focus({preventScroll:true})}
+function openLanguages(current,choose){
+ show('<h2>'+langNames[current]+'</h2><div id=choices></div>')
+ const choices=box.querySelector('#choices')
+ for(const k of menuOrder){
+  const el=document.createElement('button')
+  el.type='button';el.lang=k;el.dir='auto';el.setAttribute('aria-pressed',String(k===current))
+  el.textContent=languageTitles[k]
+  if(k===current)el.className='active'
+  el.onclick=()=>choose(k)
+  choices.append(el)
+ }
+ choices.querySelector('.active').scrollIntoView({block:'nearest'})
+}
+selector.onclick=()=>openLanguages(selector.value,k=>{D.close();selector.value=k;selector.onchange()})
+document.querySelector('#close').onclick=()=>D.close()
+D.onclick=e=>{if(e.target===D){const r=D.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)D.close()}}
 function localize(chosen){
 const key=new URLSearchParams(location.search).get('lang')?.toLowerCase()
 const lang=chosen||pick(key)||defaultLang(),ru=lang==='ru'
@@ -131,7 +181,7 @@ document.querySelector('#toSite span').textContent=siteLabels[lang];document.que
 document.querySelector('h1').textContent=ru?'На бензин':title
 document.title=document.querySelector('h1').textContent+' — Dmitry Kotlyachkov'
 document.querySelector('p').textContent=desc
-for(const button of document.querySelectorAll('button:not(.usdt):not(.world)'))button.style.display=ru?'':'none'
+for(const button of document.querySelectorAll('main > button:not(.usdt):not(.world)'))button.style.display=ru?'':'none'
 const [,card,soon]=labels[lang].split('|')
 document.querySelector('.world span').textContent=card
 document.querySelector('.world em').textContent=soon
@@ -142,7 +192,7 @@ selector.onchange=()=>{const lang=selector.value;try{localStorage.setItem('dk6.l
 try{const u=new URL(location.href);u.searchParams.set('lang',lang.toLowerCase());history.replaceState(null,'',u.href)}catch{}
 localize(lang)}
 localize()
-for(const button of document.querySelectorAll('button:enabled'))button.onclick=async()=>{
+for(const button of document.querySelectorAll('main > button:enabled'))button.onclick=async()=>{
 const el=button.querySelector('b'),name=button.className==='holder',value=name?el.textContent:el.textContent.replace(/[ -]/g,'')
 let ok=false
 try{await navigator.clipboard.writeText(value);ok=true}catch{
