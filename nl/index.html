@@ -1,4 +1,4 @@
-<!doctype html><html lang="nl" dir="ltr"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yLmYKfRt4pJckOTw8rnvCfNjFLZnYZn/1tXibMpH5LY=' 'sha256-Ih7cWXaAvGbCS8iaqrdN8Y37gS2AzEPxm1VDI9uSThs=' 'sha256-eMPbUlEfrcH4SQJFdgNKK7y0zR+25oyb1ok9b8GiIuk='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src https://dmitrykot-api.franquicias-libertex.workers.dev; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width, initial-scale=1"><title>Dmitry Kotlyachkov — Mijn reizen</title><meta name="description" content="Op mijn 43e begon ik opnieuw. Gepensioneerd kapitein bij de verkeerspolitie. Reiziger in hart en nieren. Ik ontdek de wereld en deel die met je."><link rel="preload" as="image" href="/kotoff.webp" fetchpriority="high"><meta name="theme-color" content="#101010">
+<!doctype html><html lang="nl" dir="ltr"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-yLmYKfRt4pJckOTw8rnvCfNjFLZnYZn/1tXibMpH5LY=' 'sha256-Ih7cWXaAvGbCS8iaqrdN8Y37gS2AzEPxm1VDI9uSThs=' 'sha256-lvmKBdeGthFdmBw2LnhSNT2LY2zAkTcFZq8N7GacG9E='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' https://dmitrykot-api.franquicias-libertex.workers.dev; font-src 'self' data:; manifest-src 'self'; worker-src 'self' blob:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name=viewport content="width=device-width, initial-scale=1"><title>Dmitry Kotlyachkov — Mijn reizen</title><meta name="description" content="Op mijn 43e begon ik opnieuw. Gepensioneerd kapitein bij de verkeerspolitie. Reiziger in hart en nieren. Ik ontdek de wereld en deel die met je."><link rel="preload" as="image" href="/kotoff.webp" fetchpriority="high"><meta name="theme-color" content="#101010">
 <link rel="canonical" href="https://dmitrykot.ru/nl/">
 <link rel="alternate" hreflang="ru" href="https://dmitrykot.ru/ru/">
 <link rel="alternate" hreflang="en" href="https://dmitrykot.ru/en/">
@@ -3128,100 +3128,102 @@ qr.onclick=()=>{const url=langURL(L);let q=qrcode(0,'M');q.addData(url);q.make()
 const contact={tel:'+79222009600',email:''}
 
 /* Audio: Tobias Puderer, Felis silvestris catus purrs.ogg, https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus_purrs.ogg . Excerpt 8–13s, mono, EQ, level and fades. Adapted sound CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ */
-const purr=new Audio();purr.preload='none'
-let taps=0,last=0,kitIndex=Number(get('catSequence'))||0,stopKit=null
+let purrContext,purrBuffer
+function preparePurr(){
+ try{
+  if(!purrContext||purrContext.state==='closed'){
+   const AC=window.AudioContext||window.webkitAudioContext
+   purrContext=new AC({latencyHint:'interactive'})
+   purrBuffer=null
+  }
+  if(!purrBuffer){
+   const ctx=purrContext
+   purrBuffer=fetch('/purr.wav').then(r=>{if(!r.ok)throw Error();return r.arrayBuffer()}).then(bytes=>ctx.decodeAudioData(bytes)).catch(()=>{purrBuffer=null;return null})
+  }
+  return purrBuffer
+ }catch{return Promise.resolve(null)}
+}
+let taps=0,last=0,stopKit=null
 portrait.onclick=()=>{
  const now=performance.now()
  if(now-last>650)taps=0
  last=now
- if(++taps<3)return
+ if(++taps===1)preparePurr()
+ if(taps<3)return
  taps=0
- const mode=kitIndex%6
- kitIndex=(mode+1)%6;put('catSequence',String(kitIndex))
- kittenShow(mode)
+ kittenShow()
 }
-function kittenShow(mode){
+async function kittenShow(){
  if(stopKit)stopKit()
  const cat=document.createElement('div')
  cat.id='kitten';cat.setAttribute('aria-hidden','true')
- cat.innerHTML='<svg viewBox="0 0 460 300"><defs><clipPath id="catFrame"><rect width="460" height="280"/></clipPath></defs><g clip-path="url(#catFrame)"><g id="pose" fill="#111622"><ellipse id="shade" cx="230" cy="266" rx="144" ry="12" fill="#0006"/><path id="tail" stroke="#111622" stroke-linecap="round" stroke-width="24" fill="none"/><path id="back"/><path id="legs" stroke="#111622" stroke-width="33" fill="none" stroke-linejoin="round" stroke-linecap="round"/><g id="head"><path d="M-50 -9 Q-61 -69 -49 -66 L-16 -43 Q0 -47 18 -43 L50 -65 Q60 -68 50 -7 C69 55 -64 55 -50 -9Z"/><path fill="#985a71" d="M-43 -27L-46 -51L-28 -37 M43 -27L46 -51L28 -37"/><g id="eyes"><ellipse cx="-21" rx="10" ry="12" fill="#ffe1a3"/><ellipse cx="-21" rx="4" ry="10" fill="#171924"/><circle cx="-18" cy="-5" r="2" fill="white"/><ellipse cx="21" rx="10" ry="12" fill="#ffe1a3"/><ellipse cx="21" rx="4" ry="10" fill="#171924"/><circle cx="24" cy="-5" r="2" fill="white"/></g><g id="lids" stroke="#ffe1a3" stroke-width="4" fill="none" stroke-linecap="round"><path d="M-32 -6 Q-21 4 -11 -7 M11 -7 Q22 4 32 -6"/></g><path fill="#eb9ba1" d="M-6 4Q0 1 6 4L0 10Z"/><path stroke="#bfcbd3" stroke-width="1.8" fill="none" d="M0 10Q-4 18 -10 13M0 10Q4 18 10 13M-24 9L-70 3M-24 14L-68 20M24 9L70 3M24 14L68 20"/></g><g id="arm"><path id="wrist" fill="none" stroke="#111622" stroke-width="36" stroke-linecap="round"/><g id="paw"><ellipse rx="25" ry="26"/><g fill="#e99aa5"><ellipse cy="6" rx="11" ry="8"/><circle cx="-12" cy="-6" r="4"/><circle cy="-12" r="4"/><circle cx="12" cy="-6" r="4"/></g></g></g><path id="love" fill="#ff667b" d="M0 22C-55 -13 -14 -40 0 -18C14 -40 55 -13 0 22Z"/></g><g id="laser"><circle r="16" fill="#ff52524d"/><circle r="8" fill="#ff384e"/><circle r="4" fill="#fff"/></g></g></svg>'
- document.body.append(cat)
+ cat.innerHTML='<svg viewBox="0 0 460 300"><defs><clipPath id="catFrame"><rect width="460" height="280"/></clipPath></defs><g clip-path="url(#catFrame)"><g id="pose" fill="#111622"><ellipse id="shade" cx="230" cy="266" rx="144" ry="12" fill="#0006"/><path id="tail" stroke="#111622" stroke-linecap="round" stroke-width="24" fill="none"/><path id="back"/><path id="legs" stroke="#111622" stroke-width="33" fill="none" stroke-linejoin="round" stroke-linecap="round"/><g id="head"><path d="M-50 -9 Q-61 -69 -49 -66 L-16 -43 Q0 -47 18 -43 L50 -65 Q60 -68 50 -7 C69 55 -64 55 -50 -9Z"/><path fill="#985a71" d="M-43 -27L-46 -51L-28 -37 M43 -27L46 -51L28 -37"/><g id="lids" stroke="#ffe1a3" stroke-width="4" fill="none" stroke-linecap="round"><path d="M-32 -6 Q-21 4 -11 -7 M11 -7 Q22 4 32 -6"/></g><path fill="#eb9ba1" d="M-6 4Q0 1 6 4L0 10Z"/><path stroke="#bfcbd3" stroke-width="1.8" fill="none" d="M0 10Q-4 18 -10 13M0 10Q4 18 10 13M-24 9L-70 3M-24 14L-68 20M24 9L70 3M24 14L68 20"/></g></g></g></svg>'
+ cat.style.opacity=0;document.body.append(cat)
  const art=cat.firstChild,nodes=Object.fromEntries([...art.querySelectorAll('[id]')].map(e=>[e.id,e]))
  const attr=(id,k,v)=>nodes[id].setAttribute(k,v),path=(id,d)=>attr(id,'d',d),move=(id,x,y,a=0,s=1)=>attr(id,'transform','translate('+x+' '+y+') rotate('+a+') scale('+s+')')
  function layout(){
   const vertical=matchMedia('(orientation:portrait)').matches
   const w=innerWidth,h=innerHeight,top=document.querySelector('h1').getBoundingClientRect().top
   const size=vertical?Math.min(w*.42,h*.206,330):Math.min(w*.258,h*.39,440)
-  const left=vertical?w*(mode===0?.81:.184)-size*.5:w*.443-size*.5
+  const left=vertical?w*.81-size*.5:w*.443-size*.5
   const bottom=vertical?Math.min(top-3,h*.499):h*.987
   Object.assign(art.style,{width:size+'px',left:Math.max(0,Math.min(w-size,left))+'px',top:Math.max(0,bottom-size*300/460)+'px'})
  }
  layout()
- let frameID,start=performance.now(),closed=false
- const close=()=>{if(closed)return;closed=true;cancelAnimationFrame(frameID);cat.remove();purr.pause();purr.currentTime=0;stopKit=null;taps=0;removeEventListener('keydown',key);removeEventListener('resize',layout);document.removeEventListener('visibilitychange',hide)}
+ let frameID,start,source,closed=false
+ const close=()=>{if(closed)return;closed=true;cancelAnimationFrame(frameID);cat.remove();if(source){try{source.stop()}catch{}source.disconnect()}stopKit=null;taps=0;removeEventListener('keydown',key);removeEventListener('resize',layout);document.removeEventListener('visibilitychange',hide)}
  function key(e){if(e.key==='Escape')close()}
  function hide(){if(document.hidden)close()}
  stopKit=close;cat.onclick=close;addEventListener('keydown',key);addEventListener('resize',layout);document.addEventListener('visibilitychange',hide)
- if(!purr.getAttribute('src'))purr.src='/purr.wav'
- purr.currentTime=0;purr.volume=.8;purr.play().catch(()=>{})
- const sin=Math.sin,cos=Math.cos,clamp=x=>Math.min(1,Math.max(0,x)),ease=x=>clamp(x)**2*(3-2*clamp(x)),smooth=(t,a,b)=>ease((t-a)/(b-a))
+ const sin=Math.sin,clamp=x=>Math.min(1,Math.max(0,x)),ease=x=>clamp(x)**2*(3-2*clamp(x)),smooth=(t,a,b)=>ease((t-a)/(b-a))
  const quiet=matchMedia('(prefers-reduced-motion: reduce)').matches
- const length=[5,4.3,4.4,5,4.6,4.4][mode]
+ const length=5
  function frame(clock){
-  const elapsed=Math.max(0,(clock-start)/1000)
+  if(clock<start){frameID=requestAnimationFrame(frame);return}
+  const elapsed=(clock-start)/1000
   if(elapsed>=length||closed){close();return}
-  const t=quiet?length*.52:elapsed,fade=Math.min(1,elapsed*5,(length-elapsed)*3.3)
-  cat.style.opacity=fade;purr.volume=.8*Math.min(1,(length-elapsed)*2)
+  const t=quiet?length*.52:elapsed,fade=Math.min(1,elapsed*25,(length-elapsed)*8)
+  cat.style.opacity=fade
   const breathe=sin(4*t),sway=sin(2.6*t)
-  let x=224,y=110+breathe*2,a=3*sway,s=1.28,eye=1,look=0
-  path('back','M167 255Q148 215 177 169L189 108H256L274 168Q310 206 289 255Z')
-  path('legs','M194 177L196 248H178M247 178L248 248H266')
-  path('tail','M271 238Q381 270 '+(345+26*sway)+' '+(179+8*breathe))
-  move('arm',0,0,0,0);move('love',0,0,0,0);move('laser',0,0,0,0)
-  if(mode===0){
+
    attr('pose','transform','translate(460 0) scale(-1 1)')
-   const v=smooth(t,.25,1.9)-smooth(t,3.55,4.95),hip=155-40*v
-   x=263+54*v;y=123+90*v+2*breathe;a=7*v;s=1;eye=0
+   const v=smooth(t,0,1.9)-smooth(t,3.55,5),hip=155-40*v
+   const x=263+54*v,y=123+90*v+2*breathe,a=7*v
    path('tail','M123 '+hip+' C15 155 106 18 '+(52+30*sway)+' 35')
    path('back','M96 197 Q72 '+(hip-65)+' 162 '+(hip-37)+' C210 '+(hip-25)+' 214 '+(y+1)+' '+x+' '+(y-10)+' L'+(x+2)+' '+(y+40)+' Q202 '+(y+79)+' 161 '+(hip+42)+' L137 212Z')
    path('legs','M128 '+hip+' L112 210 L107 248 H132 M155 '+(hip+14)+' L148 212 L156 243 H176 M'+(x-12)+' '+(y+13)+' L'+(253+103*v)+' 242 h28 M'+(x-39)+' '+(y+25)+' Q'+(222+40*v)+' 255 '+(222+95*v)+' 252 h29')
-  }else if(mode===1){
-   const rise=smooth(t,0,.65)*.4+smooth(t,.82,1.42)*.6-smooth(t,3.4,4.28)
-   y=425-252*rise;x=230+18*sway;a=9*sway;s=1.98;look=5*sway
-   path('back','M160 '+y+'h140v180H160Z');path('tail','');path('legs','M139 '+(y+91)+'h34M287 '+(y+91)+'h34')
-  }else if(mode===2){
-   const v=smooth(t,.3,1)-smooth(t,3.5,4.2),angle=v*(1.9+.38*sin(7*t))
-   a=-10*v
-   path('legs','M194 177L196 248H178')
-   const px=267+82*sin(angle),py=170+80*cos(angle)
-   move('arm',0,0);path('wrist','M249 157Q291 198 '+px+' '+py);move('paw',px,py,-15+24*sin(7*t),1)
-  }else if(mode===3){
-   const v=smooth(t,.15,1.65)
-   x=221-66*v;y=114+88*v+2*breathe;a=-24*v;s=1.2;eye=1-smooth(t,.4,1.35)
-   path('back','M144 245 Q'+(100-13*v)+' '+(92+42*v)+' 240 '+(96+23*v-3*breathe)+' Q'+(322+62*v)+' 110 '+(313+55*v)+' 220 Q345 277 144 245')
-   path('legs','M178 207L147 246H186M250 183L248 244H260')
-   path('tail','M'+(293+58*v)+' 195 Q388 262 248 251 Q146 252 '+(182-82*v)+' '+(232+4*sway))
-  }else if(mode===4){
-   const jump=smooth(t,2.38,3.04),lift=sin(Math.PI*jump),prep=smooth(t,1.5,2.4)-smooth(t,2.4,2.75)
-   const dx=310+78*sin(3.2*t)*(1-jump)+38*jump,dy=223+24*cos(4*t)
-   move('laser',dx,dy,0,1-smooth(t,2.65,2.94))
-   x=159+158*jump+8*sway;y=143+45*prep-64*lift+39*jump;a=7*sin(t*4);look=4;s=1.08
-   const rear=85+165*jump,base=245-84*lift
-   path('back','M'+rear+' '+base+'q-58 -99 35 -117L'+x+' '+(y-19)+'l17 53L'+(x-12)+' '+base+'Z')
-   path('legs','M'+rear+' '+(base-57)+'v60h23M'+(x-12)+' '+(y+24)+'L'+(x+33+45*lift)+' '+base+'h24')
-   path('tail','M'+rear+' '+(base-40)+'q-71 -17 '+(-42-16*sin(t*9))+' -108')
-  }else{
-   const v=smooth(t,.55,1.65)-smooth(t,3.45,4.3)
-   a=-12*v;y+=9*v;eye=1-smooth(t,.82,1.6)+smooth(t,2.6,3.3)
-   move('love',316+6*sway,119-76*smooth(t,1.32,3.78),9*sway,(smooth(t,1.2,1.76)-smooth(t,3.56,4.18))*(1+.1*sin(t*9)))
-  }
-  move('head',x,y,a,s)
-  if(mode!==5)eye*=1-Math.pow(Math.max(0,cos((t-1.94)*3.1)),80)
-  attr('eyes','transform','translate('+look+' -6) scale(1 '+eye+')')
-  attr('lids','opacity',1-eye)
+  move("head",x,y,a)
   frameID=requestAnimationFrame(frame)
  }
- frame(start)
+ let timeout
+ try{
+  const loading=preparePurr()
+  const ctx=purrContext
+  const ready=Promise.all([loading,ctx.resume()])
+  const result=await Promise.race([ready,new Promise(resolve=>{timeout=setTimeout(()=>resolve(null),4000)})])
+  if(closed)return
+  if(result?.[0]&&ctx.state==='running'){
+   source=ctx.createBufferSource()
+   source.buffer=result[0]
+   const gain=ctx.createGain()
+   source.connect(gain);gain.connect(ctx.destination)
+   const at=ctx.currentTime+.05
+   gain.gain.setValueAtTime(.8,at)
+   gain.gain.setValueAtTime(.8,at+length-.12)
+   gain.gain.linearRampToValueAtTime(0,at+length)
+   source.start(at,0,length)
+   source.stop(at+length)
+   const stamp=ctx.getOutputTimestamp?.()
+   const now=performance.now()
+   const estimated=now+1000*(at-ctx.currentTime+(ctx.outputLatency||0)+(ctx.baseLatency||0))
+   const mapped=stamp?.performanceTime+(at-stamp?.contextTime)*1000
+   start=stamp?.contextTime>0&&mapped>=now&&Math.abs(mapped-estimated)<60?mapped:estimated
+  }
+ }catch{if(source){try{source.stop()}catch{}source=null}}
+ finally{clearTimeout(timeout)}
+ if(closed)return
+ if(start===undefined)start=performance.now()
+ frameID=requestAnimationFrame(frame)
 }
 function nearest(lat,lon){
 let best=Infinity,city=null
